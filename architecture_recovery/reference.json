@@ -1,0 +1,452 @@
+{
+ "modules": {
+  "M1": "Authentication and account recovery",
+  "M2": "Home and site-wide content",
+  "M3": "About page",
+  "M4": "Services and technologies",
+  "M5": "Portfolio",
+  "M6": "Pricing and plan orders",
+  "M7": "Team and testimonials",
+  "M8": "Blog",
+  "M9": "Contact and messaging",
+  "M10": "Appointments",
+  "M11": "Admin console and shared services"
+ },
+ "assignments": {
+  "ctrl:Admin/AdminController.php": {
+   "module": "M11",
+   "why": "generic table-parameterised CRUD used by the admin console for many tables",
+   "ambiguous": false
+  },
+  "ctrl:Admin/AppointmentController.php": {
+   "module": "M10",
+   "why": "stores and emails appointments",
+   "ambiguous": false
+  },
+  "ctrl:Admin/EmailController.php": {
+   "module": "M11",
+   "why": "sends email for appointments, plan orders and generic messages; serves several features",
+   "ambiguous": true
+  },
+  "ctrl:Admin/PlanPurchaseController.php": {
+   "module": "M6",
+   "why": "lists and updates plan_purchases rows",
+   "ambiguous": false
+  },
+  "ctrl:Api/About2Controller.php": {
+   "module": "M3",
+   "why": "content for About page, consumed by About.tsx",
+   "ambiguous": false
+  },
+  "ctrl:Api/About3MainController.php": {
+   "module": "M3",
+   "why": "content for About page, consumed by About.tsx",
+   "ambiguous": false
+  },
+  "ctrl:Api/About4PrincipleController.php": {
+   "module": "M3",
+   "why": "content for About page, consumed by About.tsx",
+   "ambiguous": false
+  },
+  "ctrl:Api/AboutHeaderController.php": {
+   "module": "M3",
+   "why": "content for About page, consumed by About.tsx",
+   "ambiguous": false
+  },
+  "ctrl:Api/AuthController.php": {
+   "module": "M1",
+   "why": "admin login",
+   "ambiguous": false
+  },
+  "ctrl:Api/BannerController.php": {
+   "module": "M2",
+   "why": "banner content (hero/home area)",
+   "ambiguous": false
+  },
+  "ctrl:Api/BlogFeatureController.php": {
+   "module": "M8",
+   "why": "content for Blog page, consumed by blog.tsx",
+   "ambiguous": false
+  },
+  "ctrl:Api/BlogHeaderController.php": {
+   "module": "M8",
+   "why": "content for Blog page, consumed by blog.tsx",
+   "ambiguous": false
+  },
+  "ctrl:Api/MainBlogController.php": {
+   "module": "M8",
+   "why": "content for Blog page, consumed by blog.tsx",
+   "ambiguous": false
+  },
+  "ctrl:Api/CompanyInfoController.php": {
+   "module": "M2",
+   "why": "site-wide company details used by Home and Contact pages",
+   "ambiguous": true
+  },
+  "ctrl:Api/ContactController.php": {
+   "module": "M9",
+   "why": "handles the contact form; persists the message as a pending row in appointments",
+   "ambiguous": true
+  },
+  "ctrl:Api/ContactHeaderController.php": {
+   "module": "M9",
+   "why": "header text of Contact page",
+   "ambiguous": false
+  },
+  "ctrl:Api/ContactUS.php": {
+   "module": "M9",
+   "why": "creates a Contact record from the contact form; declares class ContactController (duplicate, not autoloadable)",
+   "ambiguous": true
+  },
+  "ctrl:Api/FAQController.php": {
+   "module": "M2",
+   "why": "FAQ content used by Home and Contact pages",
+   "ambiguous": false
+  },
+  "ctrl:Api/FaqImageController.php": {
+   "module": "M2",
+   "why": "image for FAQ section of Home (and Contact)",
+   "ambiguous": false
+  },
+  "ctrl:Api/FeatureController.php": {
+   "module": "M2",
+   "why": "feature cards consumed by Home, About and Services pages",
+   "ambiguous": true
+  },
+  "ctrl:Api/HeroSectionController.php": {
+   "module": "M2",
+   "why": "hero section of Home page",
+   "ambiguous": false
+  },
+  "ctrl:Api/NewsletterController.php": {
+   "module": "M9",
+   "why": "stores newsletter subscribers (messaging)",
+   "ambiguous": false
+  },
+  "ctrl:Api/PortfolioController.php": {
+   "module": "M5",
+   "why": "portfolio items for Portfolio page",
+   "ambiguous": false
+  },
+  "ctrl:Api/PortfolioProjectController.php": {
+   "module": "M5",
+   "why": "portfolio projects shown on Home/Portfolio",
+   "ambiguous": false
+  },
+  "ctrl:Api/PricingController.php": {
+   "module": "M6",
+   "why": "pricing plans",
+   "ambiguous": false
+  },
+  "ctrl:Api/ProcessStepController.php": {
+   "module": "M2",
+   "why": "process steps consumed by Home page, not by Services",
+   "ambiguous": true
+  },
+  "ctrl:Api/Service3Controller.php": {
+   "module": "M4",
+   "why": "'Our Process' section of Services page (consumed by Services.tsx)",
+   "ambiguous": true
+  },
+  "ctrl:Api/ServiceController.php": {
+   "module": "M4",
+   "why": "services list",
+   "ambiguous": false
+  },
+  "ctrl:Api/ServiceFeatureController.php": {
+   "module": "M4",
+   "why": "service features",
+   "ambiguous": false
+  },
+  "ctrl:Api/ServiceHeaderController.php": {
+   "module": "M4",
+   "why": "header of Services page",
+   "ambiguous": false
+  },
+  "ctrl:Api/ServiceTechnologyController.php": {
+   "module": "M4",
+   "why": "tools and technologies on Services page (routed at /technologies)",
+   "ambiguous": false
+  },
+  "ctrl:Api/SettingController.php": {
+   "module": "M2",
+   "why": "site settings, hero and cta rows",
+   "ambiguous": false
+  },
+  "ctrl:Api/StatisticController.php": {
+   "module": "M2",
+   "why": "statistics shown on Home page",
+   "ambiguous": false
+  },
+  "ctrl:Api/TeamController.php": {
+   "module": "M7",
+   "why": "team members",
+   "ambiguous": false
+  },
+  "ctrl:Api/TechnologyController.php": {
+   "module": "M4",
+   "why": "duplicate of ServiceTechnologyController over table technologies; not routed",
+   "ambiguous": true
+  },
+  "ctrl:Api/TestimonialController.php": {
+   "module": "M7",
+   "why": "testimonials",
+   "ambiguous": false
+  },
+  "ctrl:ForgotPasswordController.php": {
+   "module": "M1",
+   "why": "OTP based password recovery",
+   "ambiguous": false
+  },
+  "ctrl:ImageUploadController.php": {
+   "module": "M11",
+   "why": "image upload used by admin console",
+   "ambiguous": false
+  },
+  "ctrl:PlanPurchaseController.php": {
+   "module": "M6",
+   "why": "stores plan purchases; stale duplicate, not routed",
+   "ambiguous": false
+  },
+  "ctrl:PortfolioController.php": {
+   "module": "M6",
+   "why": "file named Portfolio but declares PlanPurchaseController and handles plan_purchase; misfiled duplicate",
+   "ambiguous": true
+  },
+  "model:About2.php": {
+   "module": "M3",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:About3Main.php": {
+   "module": "M3",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:About4Principle.php": {
+   "module": "M3",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:AboutHeader.php": {
+   "module": "M3",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:Appointment.php": {
+   "module": "M10",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:Banner.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:BlogFeature.php": {
+   "module": "M8",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:BlogHeader.php": {
+   "module": "M8",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:CompanyInfo.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": true
+  },
+  "model:Contact.php": {
+   "module": "M9",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": true
+  },
+  "model:ContactHeader.php": {
+   "module": "M9",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:ContactMessage.php": {
+   "module": "M9",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:CtaSection.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:FAQ.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:FaqImage.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:Feature.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": true
+  },
+  "model:HeroSection.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:MainBlog.php": {
+   "module": "M8",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:NewsletterSubscriber.php": {
+   "module": "M9",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:PlanPurchase.php": {
+   "module": "M6",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:Portfolio.php": {
+   "module": "M5",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:PortfolioProject.php": {
+   "module": "M5",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:PortfolioTechnology.php": {
+   "module": "M5",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:PricingFeature.php": {
+   "module": "M6",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:PricingPlan.php": {
+   "module": "M6",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:ProcessStep.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": true
+  },
+  "model:Service.php": {
+   "module": "M4",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:Service3.php": {
+   "module": "M4",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": true
+  },
+  "model:ServiceFeature.php": {
+   "module": "M4",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:ServiceHeader.php": {
+   "module": "M4",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:ServiceTechnology.php": {
+   "module": "M4",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": true
+  },
+  "model:SiteSettings.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:Statistic.php": {
+   "module": "M2",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:TeamMember.php": {
+   "module": "M7",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:Technology.php": {
+   "module": "M4",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": true
+  },
+  "model:Testimonial.php": {
+   "module": "M7",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "model:User.php": {
+   "module": "M1",
+   "why": "entity belongs to this feature area (table/fields)",
+   "ambiguous": false
+  },
+  "page:Home": {
+   "module": "M2",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": true
+  },
+  "page:About": {
+   "module": "M3",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  },
+  "page:Services": {
+   "module": "M4",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  },
+  "page:Portfolio": {
+   "module": "M5",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  },
+  "page:Contact": {
+   "module": "M9",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": true
+  },
+  "page:Blog": {
+   "module": "M8",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  },
+  "page:AdminLogin": {
+   "module": "M1",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  },
+  "page:ForgotPassword": {
+   "module": "M1",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  },
+  "page:SimpleAdminPanel": {
+   "module": "M11",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  },
+  "page:NewAdminPanel": {
+   "module": "M11",
+   "why": "routed page; module is the feature it presents",
+   "ambiguous": false
+  }
+ }
+}

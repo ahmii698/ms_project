@@ -1,0 +1,2872 @@
+{
+ "routes": [
+  {
+   "method": "OPTIONS",
+   "path": "/{any}",
+   "line": 66,
+   "mw": [],
+   "kind": "closure",
+   "tables": [],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/test",
+   "line": 79,
+   "mw": [],
+   "kind": "closure",
+   "tables": [],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about-header",
+   "line": 92,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AboutHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\AboutHeaderController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about-2",
+   "line": 93,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About2Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\About2Controller",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about-3-main",
+   "line": 94,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About3MainController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About3MainController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about-4-principles",
+   "line": 95,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About4PrincipleController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About4PrincipleController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service-header",
+   "line": 103,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceHeaderController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service-3",
+   "line": 104,
+   "mw": [],
+   "kind": "controller",
+   "controller": "Service3Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\Service3Controller",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/contact-header",
+   "line": 112,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ContactHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ContactHeaderController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/blog-header",
+   "line": 121,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogHeaderController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/blog-features",
+   "line": 124,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogFeatureController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/main-blog",
+   "line": 127,
+   "mw": [],
+   "kind": "controller",
+   "controller": "MainBlogController",
+   "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/blog-categories",
+   "line": 130,
+   "mw": [],
+   "kind": "controller",
+   "controller": "MainBlogController",
+   "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+   "action": "getCategories",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_header",
+   "line": 139,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AboutHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\AboutHeaderController",
+   "action": "adminIndex",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_header/{id}",
+   "line": 140,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AboutHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\AboutHeaderController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/about_header",
+   "line": 141,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AboutHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\AboutHeaderController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/about_header/{id}",
+   "line": 142,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AboutHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\AboutHeaderController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/about_header/{id}",
+   "line": 143,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AboutHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\AboutHeaderController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service_header",
+   "line": 146,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceHeaderController",
+   "action": "adminIndex",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service_header/{id}",
+   "line": 147,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceHeaderController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/service_header",
+   "line": 148,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceHeaderController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/service_header/{id}",
+   "line": 149,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceHeaderController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/service_header/{id}",
+   "line": 150,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceHeaderController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/contact_header",
+   "line": 153,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ContactHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ContactHeaderController",
+   "action": "adminIndex",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/contact_header/{id}",
+   "line": 154,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ContactHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ContactHeaderController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/contact_header",
+   "line": 155,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ContactHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ContactHeaderController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/contact_header/{id}",
+   "line": 156,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ContactHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ContactHeaderController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/contact_header/{id}",
+   "line": 157,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ContactHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ContactHeaderController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/blog_header",
+   "line": 160,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogHeaderController",
+   "action": "adminIndex",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/blog_header/{id}",
+   "line": 161,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogHeaderController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/blog_header",
+   "line": 162,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogHeaderController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/blog_header/{id}",
+   "line": 163,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogHeaderController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/blog_header/{id}",
+   "line": 164,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogHeaderController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogHeaderController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_2",
+   "line": 173,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About2Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\About2Controller",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_2/{id}",
+   "line": 174,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About2Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\About2Controller",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/about_2",
+   "line": 175,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About2Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\About2Controller",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/about_2/{id}",
+   "line": 176,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About2Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\About2Controller",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/about_2/{id}",
+   "line": 177,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About2Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\About2Controller",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_3_main",
+   "line": 180,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About3MainController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About3MainController",
+   "action": "adminIndex",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_3_main/{id}",
+   "line": 181,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About3MainController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About3MainController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/about_3_main",
+   "line": 182,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About3MainController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About3MainController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/about_3_main/{id}",
+   "line": 183,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About3MainController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About3MainController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/about_3_main/{id}",
+   "line": 184,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About3MainController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About3MainController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_4_principles",
+   "line": 187,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About4PrincipleController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About4PrincipleController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/about_4_principles/{id}",
+   "line": 188,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About4PrincipleController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About4PrincipleController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/about_4_principles",
+   "line": 189,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About4PrincipleController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About4PrincipleController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/about_4_principles/{id}",
+   "line": 190,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About4PrincipleController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About4PrincipleController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/about_4_principles/{id}",
+   "line": 191,
+   "mw": [],
+   "kind": "controller",
+   "controller": "About4PrincipleController",
+   "fqcn": "App\\Http\\Controllers\\Api\\About4PrincipleController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service_3",
+   "line": 199,
+   "mw": [],
+   "kind": "controller",
+   "controller": "Service3Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\Service3Controller",
+   "action": "adminIndex",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service_3/{id}",
+   "line": 200,
+   "mw": [],
+   "kind": "controller",
+   "controller": "Service3Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\Service3Controller",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/service_3",
+   "line": 201,
+   "mw": [],
+   "kind": "controller",
+   "controller": "Service3Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\Service3Controller",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/service_3/{id}",
+   "line": 202,
+   "mw": [],
+   "kind": "controller",
+   "controller": "Service3Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\Service3Controller",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/service_3/{id}",
+   "line": 203,
+   "mw": [],
+   "kind": "controller",
+   "controller": "Service3Controller",
+   "fqcn": "App\\Http\\Controllers\\Api\\Service3Controller",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/blog_features",
+   "line": 211,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogFeatureController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/blog_features/{id}",
+   "line": 212,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogFeatureController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/blog_features",
+   "line": 213,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogFeatureController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/blog_features/{id}",
+   "line": 214,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogFeatureController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/blog_features/{id}",
+   "line": 215,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BlogFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BlogFeatureController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/main_blog",
+   "line": 223,
+   "mw": [],
+   "kind": "controller",
+   "controller": "MainBlogController",
+   "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/main_blog/{id}",
+   "line": 224,
+   "mw": [],
+   "kind": "controller",
+   "controller": "MainBlogController",
+   "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/main_blog",
+   "line": 225,
+   "mw": [],
+   "kind": "controller",
+   "controller": "MainBlogController",
+   "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/main_blog/{id}",
+   "line": 226,
+   "mw": [],
+   "kind": "controller",
+   "controller": "MainBlogController",
+   "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/main_blog/{id}",
+   "line": 227,
+   "mw": [],
+   "kind": "controller",
+   "controller": "MainBlogController",
+   "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/technologies",
+   "line": 236,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/technologies/active",
+   "line": 237,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "getActiveTechnologies",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/technologies/categories",
+   "line": 238,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "getCategories",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/technologies/{id}",
+   "line": 239,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/technologies",
+   "line": 240,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/technologies/{id}",
+   "line": 241,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/technologies/{id}",
+   "line": 242,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "PATCH",
+   "path": "/technologies/{id}/toggle-status",
+   "line": 243,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceTechnologyController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+   "action": "toggleStatus",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/admin/appointments/{id}/send-email",
+   "line": 253,
+   "mw": [
+    "auth:sanctum"
+   ],
+   "kind": "controller",
+   "controller": "EmailController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\EmailController",
+   "action": "sendAppointmentEmail",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/admin/plan-orders/{id}/send-email",
+   "line": 254,
+   "mw": [
+    "auth:sanctum"
+   ],
+   "kind": "controller",
+   "controller": "EmailController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\EmailController",
+   "action": "sendPlanOrderEmail",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/appointments",
+   "line": 263,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AppointmentController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\AppointmentController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/admin/appointments/{id}/email",
+   "line": 271,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AppointmentController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\AppointmentController",
+   "action": "sendEmail",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/services",
+   "line": 279,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/team",
+   "line": 280,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TeamController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TeamController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/testimonials",
+   "line": 281,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TestimonialController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio",
+   "line": 282,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing",
+   "line": 283,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PricingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PricingController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/faqs",
+   "line": 284,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FAQController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FAQController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/banners",
+   "line": 285,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BannerController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BannerController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/features",
+   "line": 286,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FeatureController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/process-steps",
+   "line": 287,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ProcessStepController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ProcessStepController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/statistics",
+   "line": 288,
+   "mw": [],
+   "kind": "controller",
+   "controller": "StatisticController",
+   "fqcn": "App\\Http\\Controllers\\Api\\StatisticController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/company-info",
+   "line": 289,
+   "mw": [],
+   "kind": "controller",
+   "controller": "CompanyInfoController",
+   "fqcn": "App\\Http\\Controllers\\Api\\CompanyInfoController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/settings",
+   "line": 290,
+   "mw": [],
+   "kind": "controller",
+   "controller": "SettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\SettingController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/testimonials/{id}",
+   "line": 299,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TestimonialController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/testimonials",
+   "line": 300,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TestimonialController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/testimonials/{id}",
+   "line": 301,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TestimonialController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/testimonials/{id}",
+   "line": 302,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TestimonialController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/testimonials/{id}/approve",
+   "line": 303,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TestimonialController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+   "action": "approve",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/testimonials/pending",
+   "line": 304,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TestimonialController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+   "action": "pending",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/services/{id}",
+   "line": 307,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/services",
+   "line": 308,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/services/{id}",
+   "line": 309,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/services/{id}",
+   "line": 310,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/team/{id}",
+   "line": 313,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TeamController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TeamController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/team",
+   "line": 314,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TeamController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TeamController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/team/{id}",
+   "line": 315,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TeamController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TeamController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/team/{id}",
+   "line": 316,
+   "mw": [],
+   "kind": "controller",
+   "controller": "TeamController",
+   "fqcn": "App\\Http\\Controllers\\Api\\TeamController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio/{id}",
+   "line": 319,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/portfolio",
+   "line": 320,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/portfolio/{id}",
+   "line": 321,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/portfolio/{id}",
+   "line": 322,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/faqs/{id}",
+   "line": 325,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FAQController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FAQController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/faqs",
+   "line": 326,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FAQController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FAQController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/faqs/{id}",
+   "line": 327,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FAQController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FAQController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/faqs/{id}",
+   "line": 328,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FAQController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FAQController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/banners/{id}",
+   "line": 331,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BannerController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BannerController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/banners",
+   "line": 332,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BannerController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BannerController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/banners/{id}",
+   "line": 333,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BannerController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BannerController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/banners/{id}",
+   "line": 334,
+   "mw": [],
+   "kind": "controller",
+   "controller": "BannerController",
+   "fqcn": "App\\Http\\Controllers\\Api\\BannerController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/features/{id}",
+   "line": 337,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FeatureController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/features",
+   "line": 338,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FeatureController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/features/{id}",
+   "line": 339,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FeatureController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/features/{id}",
+   "line": 340,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FeatureController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/statistics/{id}",
+   "line": 343,
+   "mw": [],
+   "kind": "controller",
+   "controller": "StatisticController",
+   "fqcn": "App\\Http\\Controllers\\Api\\StatisticController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/statistics",
+   "line": 344,
+   "mw": [],
+   "kind": "controller",
+   "controller": "StatisticController",
+   "fqcn": "App\\Http\\Controllers\\Api\\StatisticController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/statistics/{id}",
+   "line": 345,
+   "mw": [],
+   "kind": "controller",
+   "controller": "StatisticController",
+   "fqcn": "App\\Http\\Controllers\\Api\\StatisticController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/statistics/{id}",
+   "line": 346,
+   "mw": [],
+   "kind": "controller",
+   "controller": "StatisticController",
+   "fqcn": "App\\Http\\Controllers\\Api\\StatisticController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/company_info",
+   "line": 354,
+   "mw": [],
+   "kind": "controller",
+   "controller": "CompanyInfoController",
+   "fqcn": "App\\Http\\Controllers\\Api\\CompanyInfoController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/company_info/{id}",
+   "line": 355,
+   "mw": [],
+   "kind": "controller",
+   "controller": "CompanyInfoController",
+   "fqcn": "App\\Http\\Controllers\\Api\\CompanyInfoController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/company_info",
+   "line": 356,
+   "mw": [],
+   "kind": "controller",
+   "controller": "CompanyInfoController",
+   "fqcn": "App\\Http\\Controllers\\Api\\CompanyInfoController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/company_info/{id}",
+   "line": 357,
+   "mw": [],
+   "kind": "controller",
+   "controller": "CompanyInfoController",
+   "fqcn": "App\\Http\\Controllers\\Api\\CompanyInfoController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/company_info/{id}",
+   "line": 358,
+   "mw": [],
+   "kind": "controller",
+   "controller": "CompanyInfoController",
+   "fqcn": "App\\Http\\Controllers\\Api\\CompanyInfoController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/settings/{id}",
+   "line": 361,
+   "mw": [],
+   "kind": "controller",
+   "controller": "SettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\SettingController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/settings",
+   "line": 362,
+   "mw": [],
+   "kind": "controller",
+   "controller": "SettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\SettingController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/settings/{id}",
+   "line": 363,
+   "mw": [],
+   "kind": "controller",
+   "controller": "SettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\SettingController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/settings/{id}",
+   "line": 364,
+   "mw": [],
+   "kind": "controller",
+   "controller": "SettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\SettingController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing/{id}",
+   "line": 367,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PricingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PricingController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/pricing",
+   "line": 368,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PricingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PricingController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/pricing/{id}",
+   "line": 369,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PricingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PricingController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/pricing/{id}",
+   "line": 370,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PricingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PricingController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/hero_section",
+   "line": 378,
+   "mw": [],
+   "kind": "controller",
+   "controller": "HeroSectionController",
+   "fqcn": "App\\Http\\Controllers\\Api\\HeroSectionController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/hero_section/{id}",
+   "line": 379,
+   "mw": [],
+   "kind": "controller",
+   "controller": "HeroSectionController",
+   "fqcn": "App\\Http\\Controllers\\Api\\HeroSectionController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/hero_section",
+   "line": 380,
+   "mw": [],
+   "kind": "controller",
+   "controller": "HeroSectionController",
+   "fqcn": "App\\Http\\Controllers\\Api\\HeroSectionController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/hero_section/{id}",
+   "line": 381,
+   "mw": [],
+   "kind": "controller",
+   "controller": "HeroSectionController",
+   "fqcn": "App\\Http\\Controllers\\Api\\HeroSectionController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/hero_section/{id}",
+   "line": 382,
+   "mw": [],
+   "kind": "controller",
+   "controller": "HeroSectionController",
+   "fqcn": "App\\Http\\Controllers\\Api\\HeroSectionController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/faq-image",
+   "line": 390,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/faq-image/{id}",
+   "line": 391,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/faq-image",
+   "line": 392,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/faq-image/{id}",
+   "line": 393,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/faq-image/{id}",
+   "line": 394,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/faq_images",
+   "line": 396,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/faq_images/{id}",
+   "line": 397,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/faq_images",
+   "line": 398,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/faq_images/{id}",
+   "line": 399,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/faq_images/{id}",
+   "line": 400,
+   "mw": [],
+   "kind": "controller",
+   "controller": "FaqImageController",
+   "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service-features",
+   "line": 408,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service-features/{id}",
+   "line": 409,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/service-features",
+   "line": 410,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/service-features/{id}",
+   "line": 411,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/service-features/{id}",
+   "line": 412,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service_features",
+   "line": 414,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/service_features/{id}",
+   "line": 415,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/service_features",
+   "line": 416,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/service_features/{service_feature}",
+   "line": 417,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/service_features/{id}",
+   "line": 418,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ServiceFeatureController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio_settings",
+   "line": 426,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioSettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioSettingController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio_settings/{id}",
+   "line": 427,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioSettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioSettingController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/portfolio_settings/{id}",
+   "line": 428,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioSettingController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioSettingController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio_projects",
+   "line": 436,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioProjectController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioProjectController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio_projects/{id}",
+   "line": 437,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioProjectController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioProjectController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/portfolio_projects",
+   "line": 438,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioProjectController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioProjectController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/portfolio_projects/{id}",
+   "line": 439,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioProjectController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioProjectController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/portfolio_projects/{id}",
+   "line": 440,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PortfolioProjectController",
+   "fqcn": "App\\Http\\Controllers\\Api\\PortfolioProjectController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/team_members",
+   "line": 448,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "team_members"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/team_members/{id}",
+   "line": 456,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "team_members"
+   ],
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/team_members",
+   "line": 464,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "team_members"
+   ],
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/team_members/{id}",
+   "line": 488,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "team_members"
+   ],
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/team_members/{id}",
+   "line": 515,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "team_members"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing_plans",
+   "line": 534,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_plans"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing_plans/{id}",
+   "line": 541,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_plans"
+   ],
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/pricing_plans",
+   "line": 549,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_plans"
+   ],
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/pricing_plans/{id}",
+   "line": 569,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_plans"
+   ],
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/pricing_plans/{id}",
+   "line": 592,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_features",
+    "pricing_plans"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing_features",
+   "line": 612,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_features"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing_features/{id}",
+   "line": 619,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_features"
+   ],
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/pricing_features",
+   "line": 627,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_features"
+   ],
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/pricing_features/{id}",
+   "line": 640,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_features"
+   ],
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/pricing_features/{id}",
+   "line": 656,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_features"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/process_steps",
+   "line": 675,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "process_steps"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/process_steps/{id}",
+   "line": 683,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "process_steps"
+   ],
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/process_steps",
+   "line": 691,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "process_steps"
+   ],
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/process_steps/{id}",
+   "line": 706,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "process_steps"
+   ],
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/process_steps/{id}",
+   "line": 724,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "process_steps"
+   ],
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/contact",
+   "line": 743,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ContactController",
+   "fqcn": "App\\Http\\Controllers\\Api\\ContactController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/newsletter",
+   "line": 744,
+   "mw": [],
+   "kind": "controller",
+   "controller": "NewsletterController",
+   "fqcn": "App\\Http\\Controllers\\Api\\NewsletterController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/admin-login",
+   "line": 752,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AuthController",
+   "fqcn": "App\\Http\\Controllers\\Api\\AuthController",
+   "action": "login",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/admin/{table}",
+   "line": 761,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AdminController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\AdminController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/admin/{table}/{id}",
+   "line": 762,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AdminController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\AdminController",
+   "action": "show",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/admin/{table}",
+   "line": 763,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AdminController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\AdminController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/admin/{table}/{id}",
+   "line": 764,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AdminController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\AdminController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "DELETE",
+   "path": "/admin/{table}/{id}",
+   "line": 765,
+   "mw": [],
+   "kind": "controller",
+   "controller": "AdminController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\AdminController",
+   "action": "destroy",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing-plans-data",
+   "line": 809,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_plans"
+   ],
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/pricing-features-data",
+   "line": 817,
+   "mw": [],
+   "kind": "closure",
+   "tables": [
+    "pricing_features"
+   ],
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/plan-purchase",
+   "line": 828,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PlanPurchaseController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\PlanPurchaseController",
+   "action": "store",
+   "loop": false
+  },
+  {
+   "method": "GET",
+   "path": "/admin/plan-purchases-list",
+   "line": 829,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PlanPurchaseController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\PlanPurchaseController",
+   "action": "index",
+   "loop": false
+  },
+  {
+   "method": "PUT",
+   "path": "/admin/plan-purchases-list/{id}",
+   "line": 830,
+   "mw": [],
+   "kind": "controller",
+   "controller": "PlanPurchaseController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\PlanPurchaseController",
+   "action": "update",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/forgot-password",
+   "line": 838,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ForgotPasswordController",
+   "fqcn": "App\\Http\\Controllers\\ForgotPasswordController",
+   "action": "sendOtp",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/verify-otp",
+   "line": 839,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ForgotPasswordController",
+   "fqcn": "App\\Http\\Controllers\\ForgotPasswordController",
+   "action": "verifyOtp",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/reset-password",
+   "line": 840,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ForgotPasswordController",
+   "fqcn": "App\\Http\\Controllers\\ForgotPasswordController",
+   "action": "resetPassword",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/send-email",
+   "line": 848,
+   "mw": [],
+   "kind": "controller",
+   "controller": "EmailController",
+   "fqcn": "App\\Http\\Controllers\\Admin\\EmailController",
+   "action": "sendEmail",
+   "loop": false
+  },
+  {
+   "method": "POST",
+   "path": "/upload",
+   "line": 856,
+   "mw": [],
+   "kind": "controller",
+   "controller": "ImageUploadController",
+   "fqcn": "App\\Http\\Controllers\\ImageUploadController",
+   "action": "upload",
+   "loop": false
+  }
+ ],
+ "loop_routes": [
+  {
+   "method": "GET",
+   "path": "/newsletter_subscribers",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "newsletter_subscribers"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/newsletter_subscribers/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "newsletter_subscribers"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/newsletter_subscribers",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "newsletter_subscribers"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/newsletter_subscribers/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "newsletter_subscribers"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/newsletter_subscribers/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "newsletter_subscribers"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/pages",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "pages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/pages/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "pages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/pages",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "pages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/pages/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "pages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/pages/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "pages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio_technologies",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "portfolio_technologies"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/portfolio_technologies/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "portfolio_technologies"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/portfolio_technologies",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "portfolio_technologies"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/portfolio_technologies/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "portfolio_technologies"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/portfolio_technologies/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "portfolio_technologies"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/users",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "users"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/users/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "users"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/users",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "users"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/users/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "users"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/users/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "users"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/plan_purchases",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "plan_purchases"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/plan_purchases/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "plan_purchases"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/plan_purchases",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "plan_purchases"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/plan_purchases/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "plan_purchases"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/plan_purchases/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "plan_purchases"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/appointments",
+   "kind": "closure",
+   "tables": [
+    "appointments"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/appointments/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "appointments"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/appointments",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "appointments"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/appointments/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "appointments"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/appointments/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "appointments"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/service_features",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "service_features"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/service_features/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "service_features"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/service_features",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "service_features"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/service_features/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "service_features"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/service_features/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "service_features"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/blog_posts",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "blog_posts"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/blog_posts/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "blog_posts"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/blog_posts",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "blog_posts"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/blog_posts/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "blog_posts"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/blog_posts/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "blog_posts"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/contact_messages",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "contact_messages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/contact_messages/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "contact_messages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/contact_messages",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "contact_messages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/contact_messages/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "contact_messages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/contact_messages/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "contact_messages"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/cta_section",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "index",
+   "tables": [
+    "cta_section"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "GET",
+   "path": "/cta_section/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "show",
+   "tables": [
+    "cta_section"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "POST",
+   "path": "/cta_section",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "store",
+   "tables": [
+    "cta_section"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "PUT",
+   "path": "/cta_section/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "update",
+   "tables": [
+    "cta_section"
+   ],
+   "loop": true,
+   "mw": []
+  },
+  {
+   "method": "DELETE",
+   "path": "/cta_section/{id}",
+   "kind": "controller",
+   "controller": "AdminController",
+   "action": "destroy",
+   "tables": [
+    "cta_section"
+   ],
+   "loop": true,
+   "mw": []
+  }
+ ],
+ "tables": [
+  "newsletter_subscribers",
+  "pages",
+  "portfolio_technologies",
+  "users",
+  "plan_purchases",
+  "appointments",
+  "service_features",
+  "blog_posts",
+  "contact_messages",
+  "cta_section"
+ ]
+}

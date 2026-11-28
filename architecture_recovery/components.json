@@ -1,0 +1,1844 @@
+[
+ {
+  "id": "ctrl:Admin/AdminController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Admin/AdminController.php",
+  "declared_class": "AdminController",
+  "fqcn": "App\\Http\\Controllers\\Admin\\AdminController",
+  "file_stem": "AdminController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/admin/{table}",
+   "/admin/{table}/{id}",
+   "/appointments",
+   "/appointments/{id}",
+   "/blog_posts",
+   "/blog_posts/{id}",
+   "/contact_messages",
+   "/contact_messages/{id}",
+   "/cta_section",
+   "/cta_section/{id}",
+   "/newsletter_subscribers",
+   "/newsletter_subscribers/{id}",
+   "/pages",
+   "/pages/{id}",
+   "/plan_purchases",
+   "/plan_purchases/{id}",
+   "/portfolio_technologies",
+   "/portfolio_technologies/{id}",
+   "/service_features",
+   "/service_features/{id}",
+   "/users",
+   "/users/{id}"
+  ],
+  "route_count": 54,
+  "models_used": [],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy",
+   "uploadImage",
+   "sendEmail"
+  ],
+  "loc": 243
+ },
+ {
+  "id": "ctrl:Admin/AppointmentController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Admin/AppointmentController.php",
+  "declared_class": "AppointmentController",
+  "fqcn": "App\\Http\\Controllers\\Admin\\AppointmentController",
+  "file_stem": "AppointmentController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/admin/appointments/{id}/email",
+   "/appointments"
+  ],
+  "route_count": 2,
+  "models_used": [
+   "Appointment"
+  ],
+  "tables_used": [],
+  "methods": [
+   "store",
+   "index",
+   "sendEmail",
+   "update",
+   "destroy"
+  ],
+  "loc": 128
+ },
+ {
+  "id": "ctrl:Admin/EmailController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Admin/EmailController.php",
+  "declared_class": "EmailController",
+  "fqcn": "App\\Http\\Controllers\\Admin\\EmailController",
+  "file_stem": "EmailController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/admin/appointments/{id}/send-email",
+   "/admin/plan-orders/{id}/send-email",
+   "/send-email"
+  ],
+  "route_count": 3,
+  "models_used": [],
+  "tables_used": [],
+  "methods": [
+   "sendEmail",
+   "sendAppointmentEmail",
+   "sendPlanOrderEmail"
+  ],
+  "loc": 84
+ },
+ {
+  "id": "ctrl:Admin/PlanPurchaseController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Admin/PlanPurchaseController.php",
+  "declared_class": "PlanPurchaseController",
+  "fqcn": "App\\Http\\Controllers\\Admin\\PlanPurchaseController",
+  "file_stem": "PlanPurchaseController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/admin/plan-purchases-list",
+   "/admin/plan-purchases-list/{id}",
+   "/plan-purchase"
+  ],
+  "route_count": 3,
+  "models_used": [],
+  "tables_used": [
+   "plan_purchases"
+  ],
+  "methods": [
+   "index",
+   "update",
+   "store"
+  ],
+  "loc": 71
+ },
+ {
+  "id": "ctrl:Api/About2Controller.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/About2Controller.php",
+  "declared_class": "About2Controller",
+  "fqcn": "App\\Http\\Controllers\\Api\\About2Controller",
+  "file_stem": "About2Controller",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/about-2",
+   "/about_2",
+   "/about_2/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "About2"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 137
+ },
+ {
+  "id": "ctrl:Api/About3MainController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/About3MainController.php",
+  "declared_class": "About3MainController",
+  "fqcn": "App\\Http\\Controllers\\Api\\About3MainController",
+  "file_stem": "About3MainController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/about-3-main",
+   "/about_3_main",
+   "/about_3_main/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "About3Main"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "adminIndex",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 192
+ },
+ {
+  "id": "ctrl:Api/About4PrincipleController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/About4PrincipleController.php",
+  "declared_class": "About4PrincipleController",
+  "fqcn": "App\\Http\\Controllers\\Api\\About4PrincipleController",
+  "file_stem": "About4PrincipleController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/about-4-principles",
+   "/about_4_principles",
+   "/about_4_principles/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "About4Principle"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 152
+ },
+ {
+  "id": "ctrl:Api/AboutHeaderController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/AboutHeaderController.php",
+  "declared_class": "AboutHeaderController",
+  "fqcn": "App\\Http\\Controllers\\Api\\AboutHeaderController",
+  "file_stem": "AboutHeaderController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/about-header",
+   "/about_header",
+   "/about_header/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "AboutHeader"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "adminIndex",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 153
+ },
+ {
+  "id": "ctrl:Api/AuthController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/AuthController.php",
+  "declared_class": "AuthController",
+  "fqcn": "App\\Http\\Controllers\\Api\\AuthController",
+  "file_stem": "AuthController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/admin-login"
+  ],
+  "route_count": 1,
+  "models_used": [
+   "User"
+  ],
+  "tables_used": [],
+  "methods": [
+   "login"
+  ],
+  "loc": 55
+ },
+ {
+  "id": "ctrl:Api/BannerController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/BannerController.php",
+  "declared_class": "BannerController",
+  "fqcn": "App\\Http\\Controllers\\Api\\BannerController",
+  "file_stem": "BannerController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/banners",
+   "/banners/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "Banner"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 115
+ },
+ {
+  "id": "ctrl:Api/BlogFeatureController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/BlogFeatureController.php",
+  "declared_class": "BlogFeatureController",
+  "fqcn": "App\\Http\\Controllers\\Api\\BlogFeatureController",
+  "file_stem": "BlogFeatureController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/blog-features",
+   "/blog_features",
+   "/blog_features/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "BlogFeature"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 130
+ },
+ {
+  "id": "ctrl:Api/BlogHeaderController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/BlogHeaderController.php",
+  "declared_class": "BlogHeaderController",
+  "fqcn": "App\\Http\\Controllers\\Api\\BlogHeaderController",
+  "file_stem": "BlogHeaderController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/blog-header",
+   "/blog_header",
+   "/blog_header/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "BlogHeader"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "adminIndex",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 91
+ },
+ {
+  "id": "ctrl:Api/CompanyInfoController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/CompanyInfoController.php",
+  "declared_class": "CompanyInfoController",
+  "fqcn": "App\\Http\\Controllers\\Api\\CompanyInfoController",
+  "file_stem": "CompanyInfoController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/company-info",
+   "/company_info",
+   "/company_info/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [],
+  "tables_used": [
+   "company_info"
+  ],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 103
+ },
+ {
+  "id": "ctrl:Api/ContactController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ContactController.php",
+  "declared_class": "ContactController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ContactController",
+  "file_stem": "ContactController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/contact"
+  ],
+  "route_count": 1,
+  "models_used": [],
+  "tables_used": [
+   "appointments"
+  ],
+  "methods": [
+   "store"
+  ],
+  "loc": 83
+ },
+ {
+  "id": "ctrl:Api/ContactHeaderController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ContactHeaderController.php",
+  "declared_class": "ContactHeaderController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ContactHeaderController",
+  "file_stem": "ContactHeaderController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/contact-header",
+   "/contact_header",
+   "/contact_header/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "ContactHeader"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "adminIndex",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 155
+ },
+ {
+  "id": "ctrl:Api/ContactUS.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ContactUS.php",
+  "declared_class": "ContactController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ContactController",
+  "file_stem": "ContactUS",
+  "autoload_ok": false,
+  "routed": false,
+  "route_paths": [
+   "/contact"
+  ],
+  "route_count": 1,
+  "models_used": [
+   "Contact"
+  ],
+  "tables_used": [],
+  "methods": [
+   "store"
+  ],
+  "loc": 33
+ },
+ {
+  "id": "ctrl:Api/FAQController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/FAQController.php",
+  "declared_class": "FAQController",
+  "fqcn": "App\\Http\\Controllers\\Api\\FAQController",
+  "file_stem": "FAQController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/faqs",
+   "/faqs/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "FAQ"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 120
+ },
+ {
+  "id": "ctrl:Api/FaqImageController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/FaqImageController.php",
+  "declared_class": "FaqImageController",
+  "fqcn": "App\\Http\\Controllers\\Api\\FaqImageController",
+  "file_stem": "FaqImageController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/faq-image",
+   "/faq-image/{id}",
+   "/faq_images",
+   "/faq_images/{id}"
+  ],
+  "route_count": 10,
+  "models_used": [
+   "FaqImage"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 142
+ },
+ {
+  "id": "ctrl:Api/FeatureController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/FeatureController.php",
+  "declared_class": "FeatureController",
+  "fqcn": "App\\Http\\Controllers\\Api\\FeatureController",
+  "file_stem": "FeatureController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/features",
+   "/features/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "Feature"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 115
+ },
+ {
+  "id": "ctrl:Api/HeroSectionController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/HeroSectionController.php",
+  "declared_class": "HeroSectionController",
+  "fqcn": "App\\Http\\Controllers\\Api\\HeroSectionController",
+  "file_stem": "HeroSectionController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/hero_section",
+   "/hero_section/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [],
+  "tables_used": [
+   "hero_section"
+  ],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 130
+ },
+ {
+  "id": "ctrl:Api/MainBlogController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/MainBlogController.php",
+  "declared_class": "MainBlogController",
+  "fqcn": "App\\Http\\Controllers\\Api\\MainBlogController",
+  "file_stem": "MainBlogController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/blog-categories",
+   "/main-blog",
+   "/main_blog",
+   "/main_blog/{id}"
+  ],
+  "route_count": 7,
+  "models_used": [
+   "MainBlog"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "getCategories",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 165
+ },
+ {
+  "id": "ctrl:Api/NewsletterController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/NewsletterController.php",
+  "declared_class": "NewsletterController",
+  "fqcn": "App\\Http\\Controllers\\Api\\NewsletterController",
+  "file_stem": "NewsletterController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/newsletter"
+  ],
+  "route_count": 1,
+  "models_used": [],
+  "tables_used": [
+   "newsletter_subscribers"
+  ],
+  "methods": [
+   "store"
+  ],
+  "loc": 36
+ },
+ {
+  "id": "ctrl:Api/PortfolioController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/PortfolioController.php",
+  "declared_class": "PortfolioController",
+  "fqcn": "App\\Http\\Controllers\\Api\\PortfolioController",
+  "file_stem": "PortfolioController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/portfolio",
+   "/portfolio/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "Portfolio"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 170
+ },
+ {
+  "id": "ctrl:Api/PortfolioProjectController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/PortfolioProjectController.php",
+  "declared_class": "PortfolioProjectController",
+  "fqcn": "App\\Http\\Controllers\\Api\\PortfolioProjectController",
+  "file_stem": "PortfolioProjectController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/portfolio_projects",
+   "/portfolio_projects/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "PortfolioProject"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 139
+ },
+ {
+  "id": "ctrl:Api/PricingController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/PricingController.php",
+  "declared_class": "PricingController",
+  "fqcn": "App\\Http\\Controllers\\Api\\PricingController",
+  "file_stem": "PricingController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/pricing",
+   "/pricing/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "PricingPlan"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 128
+ },
+ {
+  "id": "ctrl:Api/ProcessStepController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ProcessStepController.php",
+  "declared_class": "ProcessStepController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ProcessStepController",
+  "file_stem": "ProcessStepController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/process-steps"
+  ],
+  "route_count": 1,
+  "models_used": [
+   "ProcessStep"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 115
+ },
+ {
+  "id": "ctrl:Api/Service3Controller.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/Service3Controller.php",
+  "declared_class": "Service3Controller",
+  "fqcn": "App\\Http\\Controllers\\Api\\Service3Controller",
+  "file_stem": "Service3Controller",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/service-3",
+   "/service_3",
+   "/service_3/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "Service3"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "adminIndex",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 167
+ },
+ {
+  "id": "ctrl:Api/ServiceController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ServiceController.php",
+  "declared_class": "ServiceController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ServiceController",
+  "file_stem": "ServiceController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/services",
+   "/services/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "Service"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 117
+ },
+ {
+  "id": "ctrl:Api/ServiceFeatureController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ServiceFeatureController.php",
+  "declared_class": "ServiceFeatureController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ServiceFeatureController",
+  "file_stem": "ServiceFeatureController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/service-features",
+   "/service-features/{id}",
+   "/service_features",
+   "/service_features/{id}",
+   "/service_features/{service_feature}"
+  ],
+  "route_count": 10,
+  "models_used": [
+   "ServiceFeature"
+  ],
+  "tables_used": [
+   "service_features"
+  ],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy",
+   "getByService"
+  ],
+  "loc": 141
+ },
+ {
+  "id": "ctrl:Api/ServiceHeaderController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ServiceHeaderController.php",
+  "declared_class": "ServiceHeaderController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ServiceHeaderController",
+  "file_stem": "ServiceHeaderController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/service-header",
+   "/service_header",
+   "/service_header/{id}"
+  ],
+  "route_count": 6,
+  "models_used": [
+   "ServiceHeader"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "adminIndex",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 153
+ },
+ {
+  "id": "ctrl:Api/ServiceTechnologyController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/ServiceTechnologyController.php",
+  "declared_class": "ServiceTechnologyController",
+  "fqcn": "App\\Http\\Controllers\\Api\\ServiceTechnologyController",
+  "file_stem": "ServiceTechnologyController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/technologies",
+   "/technologies/active",
+   "/technologies/categories",
+   "/technologies/{id}",
+   "/technologies/{id}/toggle-status"
+  ],
+  "route_count": 8,
+  "models_used": [
+   "ServiceTechnology"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "getActiveTechnologies",
+   "getCategories",
+   "show",
+   "store",
+   "update",
+   "destroy",
+   "toggleStatus"
+  ],
+  "loc": 221
+ },
+ {
+  "id": "ctrl:Api/SettingController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/SettingController.php",
+  "declared_class": "SettingController",
+  "fqcn": "App\\Http\\Controllers\\Api\\SettingController",
+  "file_stem": "SettingController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/settings",
+   "/settings/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "CtaSection",
+   "HeroSection",
+   "SiteSettings"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index"
+  ],
+  "loc": 27
+ },
+ {
+  "id": "ctrl:Api/StatisticController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/StatisticController.php",
+  "declared_class": "StatisticController",
+  "fqcn": "App\\Http\\Controllers\\Api\\StatisticController",
+  "file_stem": "StatisticController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/statistics",
+   "/statistics/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "Statistic"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 115
+ },
+ {
+  "id": "ctrl:Api/TeamController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/TeamController.php",
+  "declared_class": "TeamController",
+  "fqcn": "App\\Http\\Controllers\\Api\\TeamController",
+  "file_stem": "TeamController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/team",
+   "/team/{id}"
+  ],
+  "route_count": 5,
+  "models_used": [
+   "TeamMember"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy"
+  ],
+  "loc": 115
+ },
+ {
+  "id": "ctrl:Api/TechnologyController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/TechnologyController.php",
+  "declared_class": "TechnologyController",
+  "fqcn": "App\\Http\\Controllers\\Api\\TechnologyController",
+  "file_stem": "TechnologyController",
+  "autoload_ok": true,
+  "routed": false,
+  "route_paths": [],
+  "route_count": 0,
+  "models_used": [],
+  "tables_used": [
+   "technologies"
+  ],
+  "methods": [
+   "index",
+   "getActiveTechnologies",
+   "store",
+   "show",
+   "update",
+   "destroy",
+   "toggleStatus",
+   "getCategories"
+  ],
+  "loc": 193
+ },
+ {
+  "id": "ctrl:Api/TestimonialController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/Api/TestimonialController.php",
+  "declared_class": "TestimonialController",
+  "fqcn": "App\\Http\\Controllers\\Api\\TestimonialController",
+  "file_stem": "TestimonialController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/testimonials",
+   "/testimonials/pending",
+   "/testimonials/{id}",
+   "/testimonials/{id}/approve"
+  ],
+  "route_count": 7,
+  "models_used": [
+   "Testimonial"
+  ],
+  "tables_used": [],
+  "methods": [
+   "index",
+   "show",
+   "store",
+   "update",
+   "destroy",
+   "pending",
+   "approve"
+  ],
+  "loc": 173
+ },
+ {
+  "id": "ctrl:ForgotPasswordController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/ForgotPasswordController.php",
+  "declared_class": "ForgotPasswordController",
+  "fqcn": "App\\Http\\Controllers\\ForgotPasswordController",
+  "file_stem": "ForgotPasswordController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/forgot-password",
+   "/reset-password",
+   "/verify-otp"
+  ],
+  "route_count": 3,
+  "models_used": [
+   "User"
+  ],
+  "tables_used": [],
+  "methods": [
+   "sendOtp",
+   "verifyOtp",
+   "resetPassword"
+  ],
+  "loc": 107
+ },
+ {
+  "id": "ctrl:ImageUploadController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/ImageUploadController.php",
+  "declared_class": "ImageUploadController",
+  "fqcn": "App\\Http\\Controllers\\ImageUploadController",
+  "file_stem": "ImageUploadController",
+  "autoload_ok": true,
+  "routed": true,
+  "route_paths": [
+   "/upload"
+  ],
+  "route_count": 1,
+  "models_used": [],
+  "tables_used": [],
+  "methods": [
+   "upload"
+  ],
+  "loc": 52
+ },
+ {
+  "id": "ctrl:PlanPurchaseController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/PlanPurchaseController.php",
+  "declared_class": "PlanPurchaseController",
+  "fqcn": "App\\Http\\Controllers\\PlanPurchaseController",
+  "file_stem": "PlanPurchaseController",
+  "autoload_ok": true,
+  "routed": false,
+  "route_paths": [],
+  "route_count": 0,
+  "models_used": [],
+  "tables_used": [
+   "plan_purchases"
+  ],
+  "methods": [
+   "store"
+  ],
+  "loc": 53
+ },
+ {
+  "id": "ctrl:PortfolioController.php",
+  "type": "controller",
+  "file": "app/Http/Controllers/PortfolioController.php",
+  "declared_class": "PlanPurchaseController",
+  "fqcn": "App\\Http\\Controllers\\PlanPurchaseController",
+  "file_stem": "PortfolioController",
+  "autoload_ok": false,
+  "routed": false,
+  "route_paths": [],
+  "route_count": 0,
+  "models_used": [
+   "PlanPurchase"
+  ],
+  "tables_used": [],
+  "methods": [
+   "store"
+  ],
+  "loc": 52
+ },
+ {
+  "id": "model:About2.php",
+  "type": "model",
+  "file": "app/Models/About2.php",
+  "declared_class": "About2",
+  "table": "about_2",
+  "fillable": [
+   "stat_number",
+   "stat_label",
+   "display_order"
+  ]
+ },
+ {
+  "id": "model:About3Main.php",
+  "type": "model",
+  "file": "app/Models/About3Main.php",
+  "declared_class": "About3Main",
+  "table": "about_3_main",
+  "fillable": [
+   "section_tag",
+   "heading_white",
+   "heading_yellow",
+   "paragraph_1",
+   "paragraph_2",
+   "image_path",
+   "feature_1",
+   "feature_2",
+   "feature_3",
+   "feature_4"
+  ]
+ },
+ {
+  "id": "model:About4Principle.php",
+  "type": "model",
+  "file": "app/Models/About4Principle.php",
+  "declared_class": "About4Principle",
+  "table": "about_4_principles",
+  "fillable": [
+   "section_tag",
+   "main_heading_white",
+   "main_heading_yellow",
+   "icon_class",
+   "card_title",
+   "card_description",
+   "is_highlighted",
+   "display_order"
+  ]
+ },
+ {
+  "id": "model:AboutHeader.php",
+  "type": "model",
+  "file": "app/Models/AboutHeader.php",
+  "declared_class": "AboutHeader",
+  "table": "about_header",
+  "fillable": [
+   "top_tagline",
+   "main_heading_white",
+   "main_heading_yellow",
+   "description"
+  ]
+ },
+ {
+  "id": "model:Appointment.php",
+  "type": "model",
+  "file": "app/Models/Appointment.php",
+  "declared_class": "Appointment",
+  "table": "appointments",
+  "fillable": [
+   "full_name",
+   "email",
+   "phone",
+   "appointment_date",
+   "appointment_time",
+   "message"
+  ]
+ },
+ {
+  "id": "model:Banner.php",
+  "type": "model",
+  "file": "app/Models/Banner.php",
+  "declared_class": "Banner",
+  "table": "banners",
+  "fillable": [
+   "text",
+   "is_active",
+   "order_number"
+  ]
+ },
+ {
+  "id": "model:BlogFeature.php",
+  "type": "model",
+  "file": "app/Models/BlogFeature.php",
+  "declared_class": "BlogFeature",
+  "table": "blog_features",
+  "fillable": [
+   "section_icon",
+   "heading_white",
+   "heading_yellow",
+   "category",
+   "image",
+   "post_date",
+   "read_time",
+   "title",
+   "description",
+   "author_name",
+   "author_role",
+   "author_initial",
+   "display_order"
+  ]
+ },
+ {
+  "id": "model:BlogHeader.php",
+  "type": "model",
+  "file": "app/Models/BlogHeader.php",
+  "declared_class": "BlogHeader",
+  "table": "blog_header",
+  "fillable": [
+   "top_tagline",
+   "main_heading_white",
+   "main_heading_yellow",
+   "sub_description",
+   "search_placeholder"
+  ]
+ },
+ {
+  "id": "model:CompanyInfo.php",
+  "type": "model",
+  "file": "app/Models/CompanyInfo.php",
+  "declared_class": "CompanyInfo",
+  "table": "company_info",
+  "fillable": [
+   "address",
+   "phone",
+   "email",
+   "business_hours",
+   "map_embed_url",
+   "facebook_url",
+   "twitter_url",
+   "instagram_url",
+   "linkedin_url"
+  ]
+ },
+ {
+  "id": "model:Contact.php",
+  "type": "model",
+  "file": "app/Models/Contact.php",
+  "declared_class": "Contact",
+  "table": "contacts",
+  "fillable": [
+   "name",
+   "email",
+   "message",
+   "phone",
+   "subject"
+  ]
+ },
+ {
+  "id": "model:ContactHeader.php",
+  "type": "model",
+  "file": "app/Models/ContactHeader.php",
+  "declared_class": "ContactHeader",
+  "table": "contact_header",
+  "fillable": [
+   "top_tagline",
+   "main_heading_white_1",
+   "main_heading_yellow",
+   "main_heading_white_2",
+   "description"
+  ]
+ },
+ {
+  "id": "model:ContactMessage.php",
+  "type": "model",
+  "file": "app/Models/ContactMessage.php",
+  "declared_class": "ContactMessage",
+  "table": "contact_messages",
+  "fillable": [
+   "name",
+   "email",
+   "phone",
+   "subject",
+   "message",
+   "is_read",
+   "is_replied",
+   "replied_at"
+  ]
+ },
+ {
+  "id": "model:CtaSection.php",
+  "type": "model",
+  "file": "app/Models/CtaSection.php",
+  "declared_class": "CtaSection",
+  "table": "cta_section",
+  "fillable": [
+   "title",
+   "description",
+   "button_text",
+   "button_link",
+   "background_image",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:FAQ.php",
+  "type": "model",
+  "file": "app/Models/FAQ.php",
+  "declared_class": "FAQ",
+  "table": "faqs",
+  "fillable": [
+   "question",
+   "answer",
+   "category",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:FaqImage.php",
+  "type": "model",
+  "file": "app/Models/FaqImage.php",
+  "declared_class": "FaqImage",
+  "table": "faq_images",
+  "fillable": [
+   "image_url",
+   "alt_text",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:Feature.php",
+  "type": "model",
+  "file": "app/Models/Feature.php",
+  "declared_class": "Feature",
+  "table": "features",
+  "fillable": [
+   "icon_name",
+   "title",
+   "description",
+   "stats",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:HeroSection.php",
+  "type": "model",
+  "file": "app/Models/HeroSection.php",
+  "declared_class": "HeroSection",
+  "table": "hero_section",
+  "fillable": [
+   "subtitle",
+   "title",
+   "description",
+   "button1_text",
+   "button1_link",
+   "button2_text",
+   "button2_link",
+   "background_type",
+   "background_value",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:MainBlog.php",
+  "type": "model",
+  "file": "app/Models/MainBlog.php",
+  "declared_class": "MainBlog",
+  "table": "main_blog",
+  "fillable": [
+   "category",
+   "image",
+   "post_date",
+   "read_time",
+   "title",
+   "description",
+   "author_name",
+   "author_initial",
+   "views",
+   "likes",
+   "comments",
+   "tags",
+   "is_featured",
+   "display_order"
+  ]
+ },
+ {
+  "id": "model:NewsletterSubscriber.php",
+  "type": "model",
+  "file": "app/Models/NewsletterSubscriber.php",
+  "declared_class": "NewsletterSubscriber",
+  "table": "newsletter_subscribers",
+  "fillable": [
+   "email",
+   "is_active",
+   "unsubscribed_at"
+  ]
+ },
+ {
+  "id": "model:PlanPurchase.php",
+  "type": "model",
+  "file": "app/Models/PlanPurchase.php",
+  "declared_class": "PlanPurchase",
+  "table": "plan_purchases",
+  "fillable": [
+   "plan_id",
+   "plan_name",
+   "price",
+   "period",
+   "customer_name",
+   "customer_email",
+   "customer_phone",
+   "message",
+   "status"
+  ]
+ },
+ {
+  "id": "model:Portfolio.php",
+  "type": "model",
+  "file": "app/Models/Portfolio.php",
+  "declared_class": "Portfolio",
+  "table": "portfolio",
+  "fillable": [
+   "title",
+   "category",
+   "image",
+   "client_name",
+   "project_year",
+   "description",
+   "project_url",
+   "is_featured",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:PortfolioProject.php",
+  "type": "model",
+  "file": "app/Models/PortfolioProject.php",
+  "declared_class": "PortfolioProject",
+  "table": "portfolio_projects",
+  "fillable": [
+   "title",
+   "description",
+   "technologies",
+   "image_1",
+   "image_2",
+   "image_3",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:PortfolioTechnology.php",
+  "type": "model",
+  "file": "app/Models/PortfolioTechnology.php",
+  "declared_class": "PortfolioTechnology",
+  "table": "portfolio_technologies",
+  "fillable": [
+   "portfolio_id",
+   "technology"
+  ]
+ },
+ {
+  "id": "model:PricingFeature.php",
+  "type": "model",
+  "file": "app/Models/PricingFeature.php",
+  "declared_class": "PricingFeature",
+  "table": "pricing_features",
+  "fillable": [
+   "plan_id",
+   "feature"
+  ]
+ },
+ {
+  "id": "model:PricingPlan.php",
+  "type": "model",
+  "file": "app/Models/PricingPlan.php",
+  "declared_class": "PricingPlan",
+  "table": "pricing_plans",
+  "fillable": [
+   "name",
+   "price",
+   "period",
+   "is_recommended",
+   "button_text",
+   "button_link",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:ProcessStep.php",
+  "type": "model",
+  "file": "app/Models/ProcessStep.php",
+  "declared_class": "ProcessStep",
+  "table": "process_steps",
+  "fillable": [
+   "step_number",
+   "title",
+   "description",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:Service.php",
+  "type": "model",
+  "file": "app/Models/Service.php",
+  "declared_class": "Service",
+  "table": "services",
+  "fillable": [
+   "icon_name",
+   "title",
+   "description",
+   "category",
+   "image",
+   "link",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:Service3.php",
+  "type": "model",
+  "file": "app/Models/Service3.php",
+  "declared_class": "Service3",
+  "table": "service_3",
+  "fillable": [
+   "section_tag",
+   "heading_white",
+   "heading_yellow",
+   "sub_description",
+   "step_number",
+   "card_title",
+   "card_description",
+   "display_order"
+  ]
+ },
+ {
+  "id": "model:ServiceFeature.php",
+  "type": "model",
+  "file": "app/Models/ServiceFeature.php",
+  "declared_class": "ServiceFeature",
+  "table": "service_features",
+  "fillable": [
+   "service_id",
+   "feature",
+   "created_at"
+  ]
+ },
+ {
+  "id": "model:ServiceHeader.php",
+  "type": "model",
+  "file": "app/Models/ServiceHeader.php",
+  "declared_class": "ServiceHeader",
+  "table": "service_header",
+  "fillable": [
+   "top_tagline",
+   "main_heading_white",
+   "main_heading_yellow",
+   "description"
+  ]
+ },
+ {
+  "id": "model:ServiceTechnology.php",
+  "type": "model",
+  "file": "app/Models/ServiceTechnology.php",
+  "declared_class": "ServiceTechnology",
+  "table": "technologies",
+  "fillable": [
+   "name",
+   "icon",
+   "category",
+   "display_order",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:SiteSettings.php",
+  "type": "model",
+  "file": "app/Models/SiteSettings.php",
+  "declared_class": "SiteSettings",
+  "table": "site_settings",
+  "fillable": [
+   "site_name",
+   "site_logo",
+   "site_favicon",
+   "meta_title",
+   "meta_description",
+   "meta_keywords",
+   "footer_text",
+   "copyright_text"
+  ]
+ },
+ {
+  "id": "model:Statistic.php",
+  "type": "model",
+  "file": "app/Models/Statistic.php",
+  "declared_class": "Statistic",
+  "table": "statistics",
+  "fillable": [
+   "icon",
+   "label",
+   "value",
+   "suffix",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:TeamMember.php",
+  "type": "model",
+  "file": "app/Models/TeamMember.php",
+  "declared_class": "TeamMember",
+  "table": "team_members",
+  "fillable": [
+   "name",
+   "role",
+   "expertise",
+   "experience",
+   "about",
+   "image",
+   "social_linkedin",
+   "social_twitter",
+   "social_github",
+   "social_instagram",
+   "order_number",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:Technology.php",
+  "type": "model",
+  "file": "app/Models/Technology.php",
+  "declared_class": "Technology",
+  "table": "technologies",
+  "fillable": [
+   "name",
+   "icon",
+   "category",
+   "display_order",
+   "is_active"
+  ]
+ },
+ {
+  "id": "model:Testimonial.php",
+  "type": "model",
+  "file": "app/Models/Testimonial.php",
+  "declared_class": "Testimonial",
+  "table": "testimonials",
+  "fillable": [
+   "client_name",
+   "testimonial_text",
+   "rating",
+   "order_number",
+   "is_active",
+   "is_approved"
+  ]
+ },
+ {
+  "id": "model:User.php",
+  "type": "model",
+  "file": "app/Models/User.php",
+  "declared_class": "User",
+  "table": null,
+  "fillable": [
+   "name",
+   "email",
+   "password",
+   "role",
+   "avatar"
+  ]
+ },
+ {
+  "id": "page:Home",
+  "type": "page",
+  "file": "src/components/pages/Home.tsx",
+  "loc": 310,
+  "endpoints": [
+   "/appointments",
+   "/company-info",
+   "/faq_images",
+   "/faqs",
+   "/features",
+   "/newsletter",
+   "/plan-purchase",
+   "/portfolio_projects",
+   "/pricing",
+   "/process-steps",
+   "/services",
+   "/statistics",
+   "/team",
+   "/testimonials"
+  ],
+  "endpoint_controllers": [
+   "AdminController",
+   "AppointmentController",
+   "CompanyInfoController",
+   "FAQController",
+   "FaqImageController",
+   "FeatureController",
+   "NewsletterController",
+   "PlanPurchaseController",
+   "PortfolioProjectController",
+   "PricingController",
+   "ProcessStepController",
+   "ServiceController",
+   "StatisticController",
+   "TeamController",
+   "TestimonialController"
+  ]
+ },
+ {
+  "id": "page:About",
+  "type": "page",
+  "file": "src/components/pages/About.tsx",
+  "loc": 301,
+  "endpoints": [
+   "/about-2",
+   "/about-3-main",
+   "/about-4-principles",
+   "/about-header",
+   "/features",
+   "/team"
+  ],
+  "endpoint_controllers": [
+   "About2Controller",
+   "About3MainController",
+   "About4PrincipleController",
+   "AboutHeaderController",
+   "FeatureController",
+   "TeamController"
+  ]
+ },
+ {
+  "id": "page:Services",
+  "type": "page",
+  "file": "src/components/pages/Services.tsx",
+  "loc": 288,
+  "endpoints": [
+   "/features",
+   "/service-3",
+   "/service-header",
+   "/services",
+   "/technologies/active"
+  ],
+  "endpoint_controllers": [
+   "FeatureController",
+   "Service3Controller",
+   "ServiceController",
+   "ServiceHeaderController",
+   "ServiceTechnologyController"
+  ]
+ },
+ {
+  "id": "page:Portfolio",
+  "type": "page",
+  "file": "src/components/pages/Portfolio.tsx",
+  "loc": 442,
+  "endpoints": [
+   "/portfolio"
+  ],
+  "endpoint_controllers": [
+   "PortfolioController"
+  ]
+ },
+ {
+  "id": "page:Contact",
+  "type": "page",
+  "file": "src/components/pages/contact.tsx",
+  "loc": 197,
+  "endpoints": [
+   "/appointments",
+   "/company-info",
+   "/contact-header",
+   "/faq_images",
+   "/faqs"
+  ],
+  "endpoint_controllers": [
+   "AdminController",
+   "AppointmentController",
+   "CompanyInfoController",
+   "ContactHeaderController",
+   "FAQController",
+   "FaqImageController"
+  ]
+ },
+ {
+  "id": "page:Blog",
+  "type": "page",
+  "file": "src/components/pages/blog.tsx",
+  "loc": 503,
+  "endpoints": [
+   "/blog-categories",
+   "/blog-features",
+   "/blog-header",
+   "/main-blog"
+  ],
+  "endpoint_controllers": [
+   "BlogFeatureController",
+   "BlogHeaderController",
+   "MainBlogController"
+  ]
+ },
+ {
+  "id": "page:AdminLogin",
+  "type": "page",
+  "file": "src/components/admin/AdminLogin.tsx",
+  "loc": 414,
+  "endpoints": [
+   "/admin-login"
+  ],
+  "endpoint_controllers": [
+   "AuthController"
+  ]
+ },
+ {
+  "id": "page:ForgotPassword",
+  "type": "page",
+  "file": "src/components/admin/ForgotPassword.tsx",
+  "loc": 632,
+  "endpoints": [
+   "/forgot-password",
+   "/reset-password",
+   "/verify-otp"
+  ],
+  "endpoint_controllers": [
+   "ForgotPasswordController"
+  ]
+ },
+ {
+  "id": "page:SimpleAdminPanel",
+  "type": "page",
+  "file": "src/components/admin/SimpleAdminPanel.tsx",
+  "loc": 221,
+  "endpoints": [],
+  "endpoint_controllers": []
+ },
+ {
+  "id": "page:NewAdminPanel",
+  "type": "page",
+  "file": "src/components/admin/NewAdminPanel.tsx",
+  "loc": 1875,
+  "endpoints": [
+   "/send-email",
+   "/testimonials",
+   "/upload"
+  ],
+  "endpoint_controllers": [
+   "EmailController",
+   "ImageUploadController",
+   "TestimonialController"
+  ]
+ }
+]

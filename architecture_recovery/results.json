@@ -1,0 +1,249 @@
+{
+ "S": {
+  "acc": 0.5977011494252874,
+  "macroP": 0.9318181818181818,
+  "macroR": 0.6540626040626041,
+  "macroF": 0.7300063572790845,
+  "per": {
+   "M1": [
+    0.75,
+    0.6,
+    0.6666666666666665,
+    5
+   ],
+   "M2": [
+    0.8333333333333334,
+    0.25,
+    0.3846153846153846,
+    20
+   ],
+   "M3": [
+    1.0,
+    1.0,
+    1.0,
+    9
+   ],
+   "M4": [
+    1.0,
+    0.6923076923076923,
+    0.8181818181818181,
+    13
+   ],
+   "M5": [
+    1.0,
+    1.0,
+    1.0,
+    6
+   ],
+   "M6": [
+    1.0,
+    0.5714285714285714,
+    0.7272727272727273,
+    7
+   ],
+   "M7": [
+    1.0,
+    0.5,
+    0.6666666666666666,
+    4
+   ],
+   "M8": [
+    1.0,
+    0.7142857142857143,
+    0.8333333333333333,
+    7
+   ],
+   "M9": [
+    1.0,
+    0.6666666666666666,
+    0.8,
+    9
+   ],
+   "M10": [
+    0.6666666666666666,
+    1.0,
+    0.8,
+    2
+   ],
+   "M11": [
+    1.0,
+    0.2,
+    0.33333333333333337,
+    5
+   ]
+  },
+  "amb_acc": 0.3888888888888889,
+  "n_amb": 18,
+  "bytype": {
+   "controller": 0.575,
+   "model": 0.5945945945945946,
+   "page": 0.7
+  },
+  "clusters": 25,
+  "matched": 11,
+  "edges": 81,
+  "dep_agree": 0.8395061728395061,
+  "n_cross": 19,
+  "cross_found": 17,
+  "mapping": {
+   "about": "M3",
+   "admin": "M1",
+   "appointment": "M10",
+   "blog": "M8",
+   "contact": "M9",
+   "faq": "M2",
+   "plan": "M6",
+   "portfolio": "M5",
+   "send": "M11",
+   "service": "M4",
+   "team": "M7"
+  },
+  "wrong": [
+   "ctrl:Admin/AdminController.php",
+   "ctrl:Admin/EmailController.php",
+   "ctrl:Api/BannerController.php",
+   "ctrl:Api/CompanyInfoController.php",
+   "ctrl:Api/FeatureController.php",
+   "ctrl:Api/HeroSectionController.php",
+   "ctrl:Api/MainBlogController.php",
+   "ctrl:Api/NewsletterController.php",
+   "ctrl:Api/PricingController.php",
+   "ctrl:Api/ProcessStepController.php",
+   "ctrl:Api/ServiceTechnologyController.php",
+   "ctrl:Api/SettingController.php",
+   "ctrl:Api/StatisticController.php",
+   "ctrl:Api/TechnologyController.php",
+   "ctrl:Api/TestimonialController.php",
+   "ctrl:ForgotPasswordController.php",
+   "ctrl:ImageUploadController.php",
+   "model:Banner.php",
+   "model:CompanyInfo.php",
+   "model:CtaSection.php",
+   "model:Feature.php",
+   "model:HeroSection.php",
+   "model:MainBlog.php",
+   "model:NewsletterSubscriber.php",
+   "model:PricingFeature.php",
+   "model:PricingPlan.php",
+   "model:ProcessStep.php",
+   "model:ServiceTechnology.php",
+   "model:SiteSettings.php",
+   "model:Statistic.php",
+   "model:Technology.php",
+   "model:Testimonial.php",
+   "page:Contact",
+   "page:ForgotPassword",
+   "page:SimpleAdminPanel"
+  ]
+ },
+ "L": {
+  "acc": 0.9885057471264368,
+  "macroP": 0.990909090909091,
+  "macroR": 0.9818181818181819,
+  "macroF": 0.9851143009037746,
+  "per": {
+   "M1": [
+    1.0,
+    1.0,
+    1.0,
+    5
+   ],
+   "M2": [
+    1.0,
+    1.0,
+    1.0,
+    20
+   ],
+   "M3": [
+    1.0,
+    1.0,
+    1.0,
+    9
+   ],
+   "M4": [
+    1.0,
+    1.0,
+    1.0,
+    13
+   ],
+   "M5": [
+    1.0,
+    1.0,
+    1.0,
+    6
+   ],
+   "M6": [
+    1.0,
+    1.0,
+    1.0,
+    7
+   ],
+   "M7": [
+    1.0,
+    1.0,
+    1.0,
+    4
+   ],
+   "M8": [
+    1.0,
+    1.0,
+    1.0,
+    7
+   ],
+   "M9": [
+    0.9,
+    1.0,
+    0.9473684210526316,
+    9
+   ],
+   "M10": [
+    1.0,
+    1.0,
+    1.0,
+    2
+   ],
+   "M11": [
+    1.0,
+    0.8,
+    0.888888888888889,
+    5
+   ]
+  },
+  "amb_acc": 0.9444444444444444,
+  "n_amb": 18,
+  "bytype": {
+   "controller": 0.975,
+   "model": 1.0,
+   "page": 1.0
+  },
+  "clusters": 11,
+  "matched": 11,
+  "edges": 81,
+  "dep_agree": 0.9876543209876543,
+  "n_cross": 19,
+  "cross_found": 19,
+  "mapping": {
+   "About page": "M3",
+   "Admin console and uploads": "M11",
+   "Appointments": "M10",
+   "Authentication and account recovery": "M1",
+   "Blog": "M8",
+   "Contact, newsletter and email messaging": "M9",
+   "Home page and site-wide content": "M2",
+   "Portfolio": "M5",
+   "Pricing and plan purchases": "M6",
+   "Services and technologies": "M4",
+   "Team and testimonials": "M7"
+  },
+  "wrong": [
+   "ctrl:Admin/EmailController.php"
+  ]
+ },
+ "mcnemar": {
+  "both": 52,
+  "only_S": 0,
+  "only_L": 34,
+  "neither": 1,
+  "p": 1.1641532182693481e-10
+ }
+}

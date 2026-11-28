@@ -1,0 +1,1352 @@
+{
+ "controllers": {
+  "Controller": {
+   "file": "app/Http/Controllers/Controller.php",
+   "ns": "App\\Http\\Controllers",
+   "models": [],
+   "tables": [],
+   "methods": [],
+   "loc": 9,
+   "generic": false
+  },
+  "ForgotPasswordController": {
+   "file": "app/Http/Controllers/ForgotPasswordController.php",
+   "ns": "App\\Http\\Controllers",
+   "models": [
+    "User"
+   ],
+   "tables": [],
+   "methods": [
+    "sendOtp",
+    "verifyOtp",
+    "resetPassword"
+   ],
+   "loc": 107,
+   "generic": false
+  },
+  "PlanPurchaseController": {
+   "file": "app/Http/Controllers/Admin/PlanPurchaseController.php",
+   "ns": "App\\Http\\Controllers\\Admin",
+   "models": [],
+   "tables": [
+    "plan_purchases"
+   ],
+   "methods": [
+    "index",
+    "update",
+    "store"
+   ],
+   "loc": 71,
+   "generic": false
+  },
+  "ImageUploadController": {
+   "file": "app/Http/Controllers/ImageUploadController.php",
+   "ns": "App\\Http\\Controllers",
+   "models": [],
+   "tables": [],
+   "methods": [
+    "upload"
+   ],
+   "loc": 52,
+   "generic": false
+  },
+  "ContactHeaderController": {
+   "file": "app/Http/Controllers/Api/ContactHeaderController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "ContactHeader"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "adminIndex",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 155,
+   "generic": false
+  },
+  "TechnologyController": {
+   "file": "app/Http/Controllers/Api/TechnologyController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [],
+   "tables": [
+    "technologies"
+   ],
+   "methods": [
+    "index",
+    "getActiveTechnologies",
+    "store",
+    "show",
+    "update",
+    "destroy",
+    "toggleStatus",
+    "getCategories"
+   ],
+   "loc": 193,
+   "generic": false
+  },
+  "PortfolioProjectController": {
+   "file": "app/Http/Controllers/Api/PortfolioProjectController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "PortfolioProject"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 139,
+   "generic": false
+  },
+  "TeamController": {
+   "file": "app/Http/Controllers/Api/TeamController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "TeamMember"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 115,
+   "generic": false
+  },
+  "NewsletterController": {
+   "file": "app/Http/Controllers/Api/NewsletterController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [],
+   "tables": [
+    "newsletter_subscribers"
+   ],
+   "methods": [
+    "store"
+   ],
+   "loc": 36,
+   "generic": false
+  },
+  "FAQController": {
+   "file": "app/Http/Controllers/Api/FAQController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "FAQ"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 120,
+   "generic": false
+  },
+  "ServiceTechnologyController": {
+   "file": "app/Http/Controllers/Api/ServiceTechnologyController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "ServiceTechnology"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "getActiveTechnologies",
+    "getCategories",
+    "show",
+    "store",
+    "update",
+    "destroy",
+    "toggleStatus"
+   ],
+   "loc": 221,
+   "generic": false
+  },
+  "AboutHeaderController": {
+   "file": "app/Http/Controllers/Api/AboutHeaderController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "AboutHeader"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "adminIndex",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 153,
+   "generic": false
+  },
+  "About3MainController": {
+   "file": "app/Http/Controllers/Api/About3MainController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "About3Main"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "adminIndex",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 192,
+   "generic": false
+  },
+  "ServiceFeatureController": {
+   "file": "app/Http/Controllers/Api/ServiceFeatureController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "ServiceFeature"
+   ],
+   "tables": [
+    "service_features"
+   ],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy",
+    "getByService"
+   ],
+   "loc": 141,
+   "generic": false
+  },
+  "ContactController": {
+   "file": "app/Http/Controllers/Api/ContactController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [],
+   "tables": [
+    "appointments"
+   ],
+   "methods": [
+    "store"
+   ],
+   "loc": 83,
+   "generic": false
+  },
+  "TestimonialController": {
+   "file": "app/Http/Controllers/Api/TestimonialController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "Testimonial"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy",
+    "pending",
+    "approve"
+   ],
+   "loc": 173,
+   "generic": false
+  },
+  "BlogFeatureController": {
+   "file": "app/Http/Controllers/Api/BlogFeatureController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "BlogFeature"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 130,
+   "generic": false
+  },
+  "About4PrincipleController": {
+   "file": "app/Http/Controllers/Api/About4PrincipleController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "About4Principle"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 152,
+   "generic": false
+  },
+  "ServiceController": {
+   "file": "app/Http/Controllers/Api/ServiceController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "Service"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 117,
+   "generic": false
+  },
+  "CompanyInfoController": {
+   "file": "app/Http/Controllers/Api/CompanyInfoController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [],
+   "tables": [
+    "company_info"
+   ],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 103,
+   "generic": false
+  },
+  "BannerController": {
+   "file": "app/Http/Controllers/Api/BannerController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "Banner"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 115,
+   "generic": false
+  },
+  "PricingController": {
+   "file": "app/Http/Controllers/Api/PricingController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "PricingPlan"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 128,
+   "generic": false
+  },
+  "Service3Controller": {
+   "file": "app/Http/Controllers/Api/Service3Controller.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "Service3"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "adminIndex",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 167,
+   "generic": false
+  },
+  "ProcessStepController": {
+   "file": "app/Http/Controllers/Api/ProcessStepController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "ProcessStep"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 115,
+   "generic": false
+  },
+  "AuthController": {
+   "file": "app/Http/Controllers/Api/AuthController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "User"
+   ],
+   "tables": [],
+   "methods": [
+    "login"
+   ],
+   "loc": 55,
+   "generic": false
+  },
+  "StatisticController": {
+   "file": "app/Http/Controllers/Api/StatisticController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "Statistic"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 115,
+   "generic": false
+  },
+  "PortfolioController": {
+   "file": "app/Http/Controllers/Api/PortfolioController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "Portfolio"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 170,
+   "generic": false
+  },
+  "MainBlogController": {
+   "file": "app/Http/Controllers/Api/MainBlogController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "MainBlog"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "getCategories",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 165,
+   "generic": false
+  },
+  "FeatureController": {
+   "file": "app/Http/Controllers/Api/FeatureController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "Feature"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 115,
+   "generic": false
+  },
+  "About2Controller": {
+   "file": "app/Http/Controllers/Api/About2Controller.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "About2"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 137,
+   "generic": false
+  },
+  "SettingController": {
+   "file": "app/Http/Controllers/Api/SettingController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "CtaSection",
+    "HeroSection",
+    "SiteSettings"
+   ],
+   "tables": [],
+   "methods": [
+    "index"
+   ],
+   "loc": 27,
+   "generic": false
+  },
+  "BlogHeaderController": {
+   "file": "app/Http/Controllers/Api/BlogHeaderController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "BlogHeader"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "adminIndex",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 91,
+   "generic": false
+  },
+  "HeroSectionController": {
+   "file": "app/Http/Controllers/Api/HeroSectionController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [],
+   "tables": [
+    "hero_section"
+   ],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 130,
+   "generic": false
+  },
+  "ServiceHeaderController": {
+   "file": "app/Http/Controllers/Api/ServiceHeaderController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "ServiceHeader"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "adminIndex",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 153,
+   "generic": false
+  },
+  "FaqImageController": {
+   "file": "app/Http/Controllers/Api/FaqImageController.php",
+   "ns": "App\\Http\\Controllers\\Api",
+   "models": [
+    "FaqImage"
+   ],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy"
+   ],
+   "loc": 142,
+   "generic": false
+  },
+  "AppointmentController": {
+   "file": "app/Http/Controllers/Admin/AppointmentController.php",
+   "ns": "App\\Http\\Controllers\\Admin",
+   "models": [
+    "Appointment"
+   ],
+   "tables": [],
+   "methods": [
+    "store",
+    "index",
+    "sendEmail",
+    "update",
+    "destroy"
+   ],
+   "loc": 128,
+   "generic": false
+  },
+  "AdminController": {
+   "file": "app/Http/Controllers/Admin/AdminController.php",
+   "ns": "App\\Http\\Controllers\\Admin",
+   "models": [],
+   "tables": [],
+   "methods": [
+    "index",
+    "show",
+    "store",
+    "update",
+    "destroy",
+    "uploadImage",
+    "sendEmail"
+   ],
+   "loc": 243,
+   "generic": true
+  },
+  "EmailController": {
+   "file": "app/Http/Controllers/Admin/EmailController.php",
+   "ns": "App\\Http\\Controllers\\Admin",
+   "models": [],
+   "tables": [],
+   "methods": [
+    "sendEmail",
+    "sendAppointmentEmail",
+    "sendPlanOrderEmail"
+   ],
+   "loc": 84,
+   "generic": false
+  }
+ },
+ "models": {
+  "HeroSection": {
+   "file": "app/Models/HeroSection.php",
+   "table": "hero_section",
+   "fillable": 10
+  },
+  "SiteSettings": {
+   "file": "app/Models/SiteSettings.php",
+   "table": "site_settings",
+   "fillable": 8
+  },
+  "Statistic": {
+   "file": "app/Models/Statistic.php",
+   "table": "statistics",
+   "fillable": 6
+  },
+  "Feature": {
+   "file": "app/Models/Feature.php",
+   "table": "features",
+   "fillable": 6
+  },
+  "About3Main": {
+   "file": "app/Models/About3Main.php",
+   "table": "about_3_main",
+   "fillable": 10
+  },
+  "PortfolioTechnology": {
+   "file": "app/Models/PortfolioTechnology.php",
+   "table": "portfolio_technologies",
+   "fillable": 2
+  },
+  "MainBlog": {
+   "file": "app/Models/MainBlog.php",
+   "table": "main_blog",
+   "fillable": 14
+  },
+  "BlogFeature": {
+   "file": "app/Models/BlogFeature.php",
+   "table": "blog_features",
+   "fillable": 13
+  },
+  "ServiceHeader": {
+   "file": "app/Models/ServiceHeader.php",
+   "table": "service_header",
+   "fillable": 4
+  },
+  "FAQ": {
+   "file": "app/Models/FAQ.php",
+   "table": "faqs",
+   "fillable": 5
+  },
+  "ServiceFeature": {
+   "file": "app/Models/ServiceFeature.php",
+   "table": "service_features",
+   "fillable": 3
+  },
+  "TeamMember": {
+   "file": "app/Models/TeamMember.php",
+   "table": "team_members",
+   "fillable": 12
+  },
+  "Appointment": {
+   "file": "app/Models/Appointment.php",
+   "table": "appointments",
+   "fillable": 6
+  },
+  "PricingPlan": {
+   "file": "app/Models/PricingPlan.php",
+   "table": "pricing_plans",
+   "fillable": 8
+  },
+  "About2": {
+   "file": "app/Models/About2.php",
+   "table": "about_2",
+   "fillable": 3
+  },
+  "ContactHeader": {
+   "file": "app/Models/ContactHeader.php",
+   "table": "contact_header",
+   "fillable": 5
+  },
+  "Portfolio": {
+   "file": "app/Models/Portfolio.php",
+   "table": "portfolio",
+   "fillable": 10
+  },
+  "Technology": {
+   "file": "app/Models/Technology.php",
+   "table": "technologies",
+   "fillable": 5
+  },
+  "Service3": {
+   "file": "app/Models/Service3.php",
+   "table": "service_3",
+   "fillable": 8
+  },
+  "About4Principle": {
+   "file": "app/Models/About4Principle.php",
+   "table": "about_4_principles",
+   "fillable": 8
+  },
+  "User": {
+   "file": "app/Models/User.php",
+   "table": null,
+   "fillable": 5
+  },
+  "Contact": {
+   "file": "app/Models/Contact.php",
+   "table": "contacts",
+   "fillable": 5
+  },
+  "ContactMessage": {
+   "file": "app/Models/ContactMessage.php",
+   "table": "contact_messages",
+   "fillable": 8
+  },
+  "FaqImage": {
+   "file": "app/Models/FaqImage.php",
+   "table": "faq_images",
+   "fillable": 3
+  },
+  "CompanyInfo": {
+   "file": "app/Models/CompanyInfo.php",
+   "table": "company_info",
+   "fillable": 9
+  },
+  "Testimonial": {
+   "file": "app/Models/Testimonial.php",
+   "table": "testimonials",
+   "fillable": 6
+  },
+  "PlanPurchase": {
+   "file": "app/Models/PlanPurchase.php",
+   "table": "plan_purchases",
+   "fillable": 9
+  },
+  "Banner": {
+   "file": "app/Models/Banner.php",
+   "table": "banners",
+   "fillable": 3
+  },
+  "NewsletterSubscriber": {
+   "file": "app/Models/NewsletterSubscriber.php",
+   "table": "newsletter_subscribers",
+   "fillable": 3
+  },
+  "Service": {
+   "file": "app/Models/Service.php",
+   "table": "services",
+   "fillable": 8
+  },
+  "ServiceTechnology": {
+   "file": "app/Models/ServiceTechnology.php",
+   "table": "technologies",
+   "fillable": 5
+  },
+  "CtaSection": {
+   "file": "app/Models/CtaSection.php",
+   "table": "cta_section",
+   "fillable": 6
+  },
+  "PortfolioProject": {
+   "file": "app/Models/PortfolioProject.php",
+   "table": "portfolio_projects",
+   "fillable": 8
+  },
+  "BlogHeader": {
+   "file": "app/Models/BlogHeader.php",
+   "table": "blog_header",
+   "fillable": 5
+  },
+  "ProcessStep": {
+   "file": "app/Models/ProcessStep.php",
+   "table": "process_steps",
+   "fillable": 5
+  },
+  "AboutHeader": {
+   "file": "app/Models/AboutHeader.php",
+   "table": "about_header",
+   "fillable": 4
+  },
+  "PricingFeature": {
+   "file": "app/Models/PricingFeature.php",
+   "table": "pricing_features",
+   "fillable": 2
+  }
+ },
+ "frontend": {
+  "App.tsx": {
+   "imports": [
+    "components/layouts/Layout.tsx",
+    "components/pages/Home.tsx",
+    "components/pages/About.tsx",
+    "components/pages/Services.tsx",
+    "components/pages/contact.tsx",
+    "components/pages/blog.tsx",
+    "components/pages/Portfolio.tsx",
+    "components/admin/SimpleAdminPanel.tsx",
+    "components/admin/NewAdminPanel.tsx",
+    "components/admin/AdminLogin.tsx",
+    "components/admin/ForgotPassword.tsx"
+   ],
+   "endpoints": [],
+   "loc": 48
+  },
+  "main.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 14
+  },
+  "routes.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 20
+  },
+  "components/EmailModal.tsx": {
+   "imports": [],
+   "endpoints": [
+    "/api/admin/appointments/${item.id}/send-email"
+   ],
+   "loc": 169
+  },
+  "components/SEO.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 48
+  },
+  "components/ProtectedRoute.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 28
+  },
+  "components/admin/AdminLogin.tsx": {
+   "imports": [],
+   "endpoints": [
+    "/admin-login"
+   ],
+   "loc": 414
+  },
+  "components/admin/ForgotPassword.tsx": {
+   "imports": [],
+   "endpoints": [
+    "/forgot-password",
+    "/reset-password",
+    "/verify-otp"
+   ],
+   "loc": 632
+  },
+  "components/admin/SimpleAdminPanel.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 221
+  },
+  "components/admin/NewAdminPanel.tsx": {
+   "imports": [],
+   "endpoints": [
+    "/send-email",
+    "/testimonials",
+    "/upload"
+   ],
+   "loc": 1875
+  },
+  "components/admin/admintables.tsx": {
+   "imports": [],
+   "endpoints": [
+    "/admin",
+    "/send-email",
+    "/upload"
+   ],
+   "loc": 1426
+  },
+  "components/layouts/Footer.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 175
+  },
+  "components/layouts/Header.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 108
+  },
+  "components/layouts/Layout.tsx": {
+   "imports": [
+    "components/layouts/Header.tsx",
+    "components/layouts/Footer.tsx",
+    "components/layouts/Sidebar.tsx",
+    "components/common/ScrollToTop.tsx"
+   ],
+   "endpoints": [],
+   "loc": 59
+  },
+  "components/layouts/Sidebar.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 110
+  },
+  "components/common/ScrollToTop.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 47
+  },
+  "components/common/ProcessBalls.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 362
+  },
+  "components/common/HeroCube.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 249
+  },
+  "components/common/LoadingScreen.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 111
+  },
+  "components/demo/splite.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 63
+  },
+  "components/demo/SplineDemo.tsx": {
+   "imports": [
+    "components/demo/splite.tsx"
+   ],
+   "endpoints": [],
+   "loc": 113
+  },
+  "components/demo/HeroScrollDemo.tsx": {
+   "imports": [
+    "components/ui/container-scroll-animation.jsx"
+   ],
+   "endpoints": [
+    "${API_URL}/portfolio_projects",
+    "/portfolio_projects"
+   ],
+   "loc": 531
+  },
+  "components/demo/SplineSceneBasic.tsx": {
+   "imports": [
+    "components/demo/splite.tsx"
+   ],
+   "endpoints": [],
+   "loc": 96
+  },
+  "components/pages/contact.tsx": {
+   "imports": [
+    "components/SEO.tsx",
+    "components/pages/sections/ContactSection.tsx",
+    "components/pages/sections/FaqSection.tsx"
+   ],
+   "endpoints": [
+    "${API_URL}/company-info",
+    "${API_URL}/contact-header",
+    "${API_URL}/faqs",
+    "/company-info",
+    "/contact-header",
+    "/faqs"
+   ],
+   "loc": 197
+  },
+  "components/pages/blog.tsx": {
+   "imports": [
+    "components/SEO.tsx"
+   ],
+   "endpoints": [
+    "${API_URL}/blog-categories",
+    "${API_URL}/blog-features",
+    "${API_URL}/blog-header",
+    "${API_URL}/main-blog",
+    "/blog-categories",
+    "/blog-features",
+    "/blog-header",
+    "/main-blog"
+   ],
+   "loc": 503
+  },
+  "components/pages/Home.tsx": {
+   "imports": [
+    "components/SEO.tsx",
+    "components/pages/sections/HeroSection.tsx",
+    "components/pages/sections/ServicesSection.tsx",
+    "components/demo/HeroScrollDemo.tsx",
+    "components/pages/sections/FeaturesSection.tsx",
+    "components/pages/sections/StatsSection.tsx",
+    "components/pages/sections/ProcessSection.tsx",
+    "components/pages/sections/TeamSection.tsx",
+    "components/pages/sections/PricingSection.tsx",
+    "components/pages/sections/TestimonialsSection.tsx",
+    "components/pages/sections/FaqSection.tsx",
+    "components/pages/sections/ContactSection.tsx",
+    "components/pages/sections/NewsletterSection.tsx",
+    "components/pages/modals/AppointmentModal.tsx",
+    "components/pages/modals/PlanModal.tsx",
+    "components/pages/modals/TestimonialModal.tsx",
+    "components/pages/modals/NewsletterModal.tsx",
+    "components/common/LoadingScreen.tsx"
+   ],
+   "endpoints": [
+    "${API_URL}/company-info",
+    "${API_URL}/faq_images",
+    "${API_URL}/faqs",
+    "${API_URL}/features",
+    "${API_URL}/pricing",
+    "${API_URL}/process-steps",
+    "${API_URL}/services",
+    "${API_URL}/statistics",
+    "${API_URL}/team",
+    "${API_URL}/testimonials",
+    "/company-info",
+    "/faq_images",
+    "/faqs",
+    "/features",
+    "/pricing",
+    "/process-steps",
+    "/services",
+    "/statistics",
+    "/team",
+    "/testimonials"
+   ],
+   "loc": 310
+  },
+  "components/pages/AdminLogin.tsx": {
+   "imports": [],
+   "endpoints": [
+    "http://127.0.0.1:8000/api/admin-login"
+   ],
+   "loc": 1
+  },
+  "components/pages/test.tsx": {
+   "imports": [
+    "services/api.js",
+    "demo.jsx",
+    "components/common/ProcessBalls.tsx",
+    "components/demo/HeroScrollDemo.tsx"
+   ],
+   "endpoints": [
+    "/appointments",
+    "/banners",
+    "/company-info",
+    "/contact",
+    "/faq-image",
+    "/faqs",
+    "/features",
+    "/newsletter",
+    "/plan-purchase",
+    "/portfolio",
+    "/pricing",
+    "/process-steps",
+    "/services",
+    "/statistics",
+    "/team",
+    "/testimonials"
+   ],
+   "loc": 2945
+  },
+  "components/pages/Portfolio.tsx": {
+   "imports": [
+    "components/SEO.tsx"
+   ],
+   "endpoints": [
+    "${API_URL}/portfolio",
+    "/portfolio"
+   ],
+   "loc": 442
+  },
+  "components/pages/Services.tsx": {
+   "imports": [
+    "components/SEO.tsx",
+    "components/pages/sections/FeaturesSection.tsx"
+   ],
+   "endpoints": [
+    "${API_URL}/features",
+    "${API_URL}/service-3",
+    "${API_URL}/service-header",
+    "${API_URL}/services",
+    "${API_URL}/technologies/active",
+    "/features",
+    "/service-3",
+    "/service-header",
+    "/services",
+    "/technologies/active"
+   ],
+   "loc": 288
+  },
+  "components/pages/About.tsx": {
+   "imports": [
+    "components/SEO.tsx",
+    "components/pages/sections/TeamSection.tsx",
+    "components/pages/sections/FeaturesSection.tsx"
+   ],
+   "endpoints": [
+    "${API_URL}/about-2",
+    "${API_URL}/about-3-main",
+    "${API_URL}/about-4-principles",
+    "${API_URL}/about-header",
+    "${API_URL}/features",
+    "${API_URL}/team",
+    "/about-2",
+    "/about-3-main",
+    "/about-4-principles",
+    "/about-header",
+    "/features",
+    "/team"
+   ],
+   "loc": 301
+  },
+  "components/pages/PricingSection.tsx": {
+   "imports": [],
+   "endpoints": [
+    "/plan-purchase",
+    "/pricing-features",
+    "/pricing-plans"
+   ],
+   "loc": 431
+  },
+  "components/pages/modals/PlanModal.tsx": {
+   "imports": [],
+   "endpoints": [
+    "${API_URL}/plan-purchase",
+    "/plan-purchase"
+   ],
+   "loc": 196
+  },
+  "components/pages/modals/AppointmentModal.tsx": {
+   "imports": [
+    "utils/responsive.ts"
+   ],
+   "endpoints": [
+    "${API_URL}/appointments",
+    "/appointments"
+   ],
+   "loc": 529
+  },
+  "components/pages/modals/NewsletterModal.tsx": {
+   "imports": [],
+   "endpoints": [
+    "${API_URL}/newsletter",
+    "/newsletter"
+   ],
+   "loc": 321
+  },
+  "components/pages/modals/TestimonialModal.tsx": {
+   "imports": [],
+   "endpoints": [
+    "${API_URL}/testimonials",
+    "/testimonials"
+   ],
+   "loc": 210
+  },
+  "components/pages/sections/FeaturesSection.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 91
+  },
+  "components/pages/sections/StatsSection.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 67
+  },
+  "components/pages/sections/TeamSection.tsx": {
+   "imports": [
+    "utils/responsive.ts"
+   ],
+   "endpoints": [],
+   "loc": 303
+  },
+  "components/pages/sections/HeroSection.tsx": {
+   "imports": [
+    "components/demo/SplineSceneBasic.tsx"
+   ],
+   "endpoints": [],
+   "loc": 127
+  },
+  "components/pages/sections/ContactSection.tsx": {
+   "imports": [
+    "utils/responsive.ts"
+   ],
+   "endpoints": [
+    "${API_URL}/appointments",
+    "/appointments"
+   ],
+   "loc": 477
+  },
+  "components/pages/sections/FaqSection.tsx": {
+   "imports": [
+    "utils/responsive.ts"
+   ],
+   "endpoints": [
+    "${API_URL}/faq_images",
+    "/faq_images"
+   ],
+   "loc": 259
+  },
+  "components/pages/sections/ServicesSection.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 101
+  },
+  "components/pages/sections/NewsletterSection.tsx": {
+   "imports": [
+    "utils/responsive.ts"
+   ],
+   "endpoints": [
+    "${API_URL}/newsletter",
+    "/newsletter"
+   ],
+   "loc": 165
+  },
+  "components/pages/sections/ProcessSection.tsx": {
+   "imports": [
+    "components/common/ProcessBalls.tsx"
+   ],
+   "endpoints": [],
+   "loc": 24
+  },
+  "components/pages/sections/PricingSection.tsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 105
+  },
+  "components/pages/sections/TestimonialsSection.tsx": {
+   "imports": [
+    "utils/responsive.ts"
+   ],
+   "endpoints": [],
+   "loc": 205
+  },
+  "demo.jsx": {
+   "imports": [
+    "components/ui/splite.jsx"
+   ],
+   "endpoints": [],
+   "loc": 30
+  },
+  "SimpleSpline.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 22
+  },
+  "SplineDemo.jsx": {
+   "imports": [
+    "splite.jsx"
+   ],
+   "endpoints": [],
+   "loc": 112
+  },
+  "spotlight.jsx": {
+   "imports": [
+    "lib/utils.js"
+   ],
+   "endpoints": [],
+   "loc": 51
+  },
+  "splite.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 59
+  },
+  "card.jsx": {
+   "imports": [
+    "lib/utils.js"
+   ],
+   "endpoints": [],
+   "loc": 57
+  },
+  "components/SimpleSpline.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 22
+  },
+  "components/SplineDemo.jsx": {
+   "imports": [
+    "components/ui/splite.jsx",
+    "components/ui/card.jsx",
+    "components/ui/spotlight.jsx"
+   ],
+   "endpoints": [],
+   "loc": 116
+  },
+  "ui/spotlight.jsx": {
+   "imports": [
+    "lib/utils.js"
+   ],
+   "endpoints": [],
+   "loc": 51
+  },
+  "ui/splite.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 59
+  },
+  "ui/card.jsx": {
+   "imports": [
+    "lib/utils.js"
+   ],
+   "endpoints": [],
+   "loc": 57
+  },
+  "components/ui/container-scroll-animation.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 107
+  },
+  "components/ui/spotlight.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 7
+  },
+  "components/ui/splite.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 19
+  },
+  "components/ui/card.jsx": {
+   "imports": [],
+   "endpoints": [],
+   "loc": 7
+  }
+ }
+}

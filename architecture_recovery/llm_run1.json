@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "model": "Claude Sonnet 5.5",
+  "date": "2026-11-24",
+  "runs": 1,
+  "input": "evidence_package.md only (reference not consulted)"
+ },
+ "modules": [
+  {
+   "name": "Authentication and account recovery",
+   "confidence": "high",
+   "evidence": "login controller, OTP password reset, User model, login and forgot-password pages",
+   "members": [
+    "ctrl:Api/AuthController.php",
+    "ctrl:ForgotPasswordController.php",
+    "model:User.php",
+    "page:AdminLogin",
+    "page:ForgotPassword"
+   ]
+  },
+  {
+   "name": "Home page and site-wide content",
+   "confidence": "medium",
+   "evidence": "hero, banners, stats, FAQs, features, process steps, company info, settings are all consumed by Home or shared across pages",
+   "members": [
+    "ctrl:Api/BannerController.php",
+    "ctrl:Api/HeroSectionController.php",
+    "ctrl:Api/SettingController.php",
+    "ctrl:Api/StatisticController.php",
+    "ctrl:Api/ProcessStepController.php",
+    "ctrl:Api/FeatureController.php",
+    "ctrl:Api/FAQController.php",
+    "ctrl:Api/FaqImageController.php",
+    "ctrl:Api/CompanyInfoController.php",
+    "model:Banner.php",
+    "model:HeroSection.php",
+    "model:CtaSection.php",
+    "model:SiteSettings.php",
+    "model:Statistic.php",
+    "model:ProcessStep.php",
+    "model:Feature.php",
+    "model:FAQ.php",
+    "model:FaqImage.php",
+    "model:CompanyInfo.php",
+    "page:Home"
+   ]
+  },
+  {
+   "name": "About page",
+   "confidence": "high",
+   "evidence": "four about-* controllers and models consumed only by About page",
+   "members": [
+    "ctrl:Api/AboutHeaderController.php",
+    "ctrl:Api/About2Controller.php",
+    "ctrl:Api/About3MainController.php",
+    "ctrl:Api/About4PrincipleController.php",
+    "model:AboutHeader.php",
+    "model:About2.php",
+    "model:About3Main.php",
+    "model:About4Principle.php",
+    "page:About"
+   ]
+  },
+  {
+   "name": "Services and technologies",
+   "confidence": "high",
+   "evidence": "service header/list/process/features and the technologies endpoint are consumed by Services page; two models and a controller map to table technologies",
+   "members": [
+    "ctrl:Api/ServiceController.php",
+    "ctrl:Api/ServiceHeaderController.php",
+    "ctrl:Api/Service3Controller.php",
+    "ctrl:Api/ServiceFeatureController.php",
+    "ctrl:Api/ServiceTechnologyController.php",
+    "ctrl:Api/TechnologyController.php",
+    "model:Service.php",
+    "model:ServiceHeader.php",
+    "model:Service3.php",
+    "model:ServiceFeature.php",
+    "model:ServiceTechnology.php",
+    "model:Technology.php",
+    "page:Services"
+   ]
+  },
+  {
+   "name": "Portfolio",
+   "confidence": "high",
+   "evidence": "portfolio and portfolio_projects controllers and models, Portfolio page",
+   "members": [
+    "ctrl:Api/PortfolioController.php",
+    "ctrl:Api/PortfolioProjectController.php",
+    "model:Portfolio.php",
+    "model:PortfolioProject.php",
+    "model:PortfolioTechnology.php",
+    "page:Portfolio"
+   ]
+  },
+  {
+   "name": "Pricing and plan purchases",
+   "confidence": "high",
+   "evidence": "pricing plans, pricing features and plan_purchases handling; one file named PortfolioController actually declares a plan-purchase controller",
+   "members": [
+    "ctrl:Api/PricingController.php",
+    "ctrl:Admin/PlanPurchaseController.php",
+    "ctrl:PlanPurchaseController.php",
+    "ctrl:PortfolioController.php",
+    "model:PricingPlan.php",
+    "model:PricingFeature.php",
+    "model:PlanPurchase.php"
+   ]
+  },
+  {
+   "name": "Team and testimonials",
+   "confidence": "medium",
+   "evidence": "team members and testimonials are people-centred content shown on Home/About",
+   "members": [
+    "ctrl:Api/TeamController.php",
+    "ctrl:Api/TestimonialController.php",
+    "model:TeamMember.php",
+    "model:Testimonial.php"
+   ]
+  },
+  {
+   "name": "Blog",
+   "confidence": "high",
+   "evidence": "blog header, features and posts consumed only by blog page",
+   "members": [
+    "ctrl:Api/BlogHeaderController.php",
+    "ctrl:Api/BlogFeatureController.php",
+    "ctrl:Api/MainBlogController.php",
+    "model:BlogHeader.php",
+    "model:BlogFeature.php",
+    "model:MainBlog.php",
+    "page:Blog"
+   ]
+  },
+  {
+   "name": "Contact, newsletter and email messaging",
+   "confidence": "medium",
+   "evidence": "contact form handlers, contact header, newsletter subscription, outgoing email controller",
+   "members": [
+    "ctrl:Api/ContactController.php",
+    "ctrl:Api/ContactUS.php",
+    "ctrl:Api/ContactHeaderController.php",
+    "ctrl:Api/NewsletterController.php",
+    "ctrl:Admin/EmailController.php",
+    "model:Contact.php",
+    "model:ContactHeader.php",
+    "model:ContactMessage.php",
+    "model:NewsletterSubscriber.php",
+    "page:Contact"
+   ]
+  },
+  {
+   "name": "Appointments",
+   "confidence": "high",
+   "evidence": "appointment booking controller and model",
+   "members": [
+    "ctrl:Admin/AppointmentController.php",
+    "model:Appointment.php"
+   ]
+  },
+  {
+   "name": "Admin console and uploads",
+   "confidence": "medium",
+   "evidence": "generic table CRUD controller, image upload, and the admin panel pages",
+   "members": [
+    "ctrl:Admin/AdminController.php",
+    "ctrl:ImageUploadController.php",
+    "page:SimpleAdminPanel",
+    "page:NewAdminPanel"
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "id": "ctrl:Api/ContactController.php",
+   "reason": "route /contact but body writes rows into appointments table"
+  },
+  {
+   "id": "ctrl:Admin/EmailController.php",
+   "reason": "serves appointments, plan orders and generic email; no single feature owner"
+  },
+  {
+   "id": "ctrl:PortfolioController.php",
+   "reason": "file name says Portfolio but class and model are plan purchase"
+  },
+  {
+   "id": "ctrl:Api/ProcessStepController.php",
+   "reason": "similar to Service3 (step_number) but consumed by Home not Services"
+  },
+  {
+   "id": "ctrl:Api/FeatureController.php",
+   "reason": "consumed by Home, About and Services"
+  },
+  {
+   "id": "page:SimpleAdminPanel",
+   "reason": "no API call found, assigned by file name only"
+  },
+  {
+   "id": "ctrl:Api/TeamController.php",
+   "reason": "consumed by Home and About"
+  }
+ ],
+ "verify": [
+  "Whether /contact is used by any page (Contact page calls /appointments)",
+  "Whether Technology and ServiceTechnology models both map to table technologies on purpose",
+  "Whether SimpleAdminPanel is still in use"
+ ]
+}
